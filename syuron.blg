@@ -1,0 +1,90 @@
+This is pBibTeX, Version 0.99d-j0.33 (utf8.euc) (TeX Live 2016/W32TeX)
+Capacity: max_strings=100000, hash_size=100000, hash_prime=85009
+The top-level auxiliary file: syuron.aux
+The style file: jecon.bst
+Reallocated glb_str_ptr (elt_size=4) to 20 items from 10.
+Reallocated global_strs (elt_size=20001) to 20 items from 10.
+Reallocated glb_str_end (elt_size=4) to 20 items from 10.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated glb_str_ptr (elt_size=4) to 30 items from 20.
+Reallocated global_strs (elt_size=20001) to 30 items from 20.
+Reallocated glb_str_end (elt_size=4) to 30 items from 20.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
+Database file #1: bunken.bib
+I was expecting a `,' or a `}'---line 58 of file bunken.bib
+ : @article{河越 
+ :               正明,
+I'm skipping whatever remains of this entry
+Warning--I didn't find a database entry for "Konchitchki2014a、Konchitchki2014b"
+Warning--I didn't find a database entry for "中野2017"
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 12000 items from 9000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
+while executing---line 4872 of file jecon.bst
+Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
+while executing---line 4876 of file jecon.bst
+Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
+while executing---line 4880 of file jecon.bst
+Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
+while executing---line 4884 of file jecon.bst
+Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
+while executing---line 4953 of file jecon.bst
+Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
+while executing---line 5000 of file jecon.bst
+Warning--there is no volume, number, and pages in Bonsall2013
+Warning--there is no volume, number, and pages in Dichev2013
+Warning--there is no volume, number, and pages in Muramiya2016
+Warning--there is no volume, number, and pages in Nallareddy2014
+Warning--there is no volume, number, and pages in Ogneva2013
+Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
+while executing---line 5088 of file jecon.bst
+Warning--there is no volume, number, and pages in Shivakumar2014
+Warning--there's a number but no volume in Kawagoe2008
+Warning--there is no volume, number, and pages in 藤原2016
+You've used 38 entries,
+            9741 wiz_defined-function locations,
+            2031 strings with 18348 characters,
+and the built_in function-call counts, 60633 in all, are:
+= -- 9795
+> -- 1360
+< -- 95
++ -- 481
+- -- 440
+* -- 2511
+:= -- 7634
+add.period$ -- 24
+call.type$ -- 38
+change.case$ -- 264
+chr.to.int$ -- 37
+cite$ -- 46
+duplicate$ -- 1700
+empty$ -- 3420
+format.name$ -- 641
+if$ -- 16765
+int.to.chr$ -- 1
+int.to.str$ -- 0
+missing$ -- 0
+newline$ -- 138
+num.names$ -- 308
+pop$ -- 855
+preamble$ -- 1
+purify$ -- 348
+quote$ -- 0
+skip$ -- 5434
+stack$ -- 0
+substring$ -- 4990
+swap$ -- 207
+text.length$ -- 115
+text.prefix$ -- 84
+top$ -- 0
+type$ -- 440
+warning$ -- 8
+while$ -- 316
+width$ -- 0
+write$ -- 598
+is.kanji.str$ -- 1539
+(There were 8 error messages)

@@ -1,0 +1,215 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%  This bbl file is created by jecon.bst ver.5.3.1
+%  The latest jecon.bst is available at
+%  <http://shirotakeda.org/ja/tex-ja/jecon-ja.html>
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%% Definition of \bysame
+\ifx\undefined\bysame
+\newcommand{\bysame}{\hskip.3em \leavevmode\rule[.5ex]{2.5em}{.3pt}\hskip0.5em}
+\fi
+
+%%% Definition of \bysamejp
+\ifx\undefined\bysamejp
+\newcommand{\bysamejp}{\hskip.2em
+  \leavevmode\rule[.7ex]{2.5em}{.3pt}\hskip0.3em}
+\fi
+
+
+\begin{thebibliography}{xxx}
+
+
+\harvarditem[Ball and Sadka]{Ball and Sadka}{2015}{Ball2015}
+Ball, Ray and Gil Sadka (2015) ``{Aggregate earnings and why they matter},''
+  \textit{ Journal of Accounting Literature}, Vol. 34, pp. 39--57, DOI:
+  \url{http://dx.doi.org/10.1016/j.acclit.2015.01.001}.
+
+\harvarditem[Ball et~al.]{Ball, Sadka and Sadka}{2009}{Sadka2009}
+Ball, Ray, Gil Sadka, and Ronnie Sadka (2009) ``{Aggregate earnings and asset
+  prices},'' \textit{ Journal of Accounting Research}, Vol. 91, pp. 389--406,
+  DOI: \url{http://dx.doi.org/10.1111/j.1475-679X.2009.00351.x}.
+
+\harvarditem[Barth et~al.]{Barth, Konchitchki and Landsman}{2013}{Barth2013}
+Barth, Mary~E, Yaniv Konchitchki, and Wayne~R Landsman (2013) ``Cost of capital
+  and earnings transparency,'' \textit{ Journal of Accounting and Economics},
+  Vol. 55, No. 2, pp. 206--224.
+
+\harvarditem[Beaver]{Beaver}{1968}{Beaver1968}
+Beaver, William~H (1968) ``The information content of annual earnings
+  announcements,'' \textit{ Journal of accounting research}, pp. 67--92.
+
+\harvarditem[Bonsall et~al.]{Bonsall, Bozanic and Fischer}{2013}{Bonsall2013}
+Bonsall, Samuel~B., Zahn Bozanic, and Paul~E. Fischer (2013) ``{What do
+  management earnings forecasts convey about the macroeconomy?},'' \textit{
+  Journal of Accounting Research}, DOI:
+  \url{http://dx.doi.org/10.1111/1475-679X.12007}.
+
+\harvarditem[Campbell]{Campbell}{1991}{Campbell1991}
+Campbell, J.Y. (1991) ``{A Variance Decomposition for Stock Returns},''
+  \textit{ The Economic Journal}, Vol. 101, No. 405, pp. 157--179.
+
+\harvarditem[Defond et~al.]{Defond, Konchitchki, McMullin and
+  O'Leary}{2013}{Defond2013}
+Defond, Mark~L., Yaniv Konchitchki, Jeff~L. McMullin, and Daniel~E. O'Leary
+  (2013) ``{Capital markets valuation and accounting performance of most
+  admired knowledge enterprise (MAKE) award winners},'' \textit{ Decision
+  Support Systems}, Vol. 56, pp. 348--360, DOI:
+  \url{http://dx.doi.org/10.1016/j.dss.2013.07.001}.
+
+\harvarditem[Dichev]{Dichev}{2013}{Dichev2013}
+Dichev, Ilia~D (2013) ``{Quality earnings: Insights from comparing GAAP to NIPA
+  earnings},'' \textit{ Working Paper}.
+
+\harvarditem[Gallo et~al.]{Gallo, Hann and Li}{2016}{Gallo2016}
+Gallo, Lindsey~A., Rebecca~N. Hann, and Congcong Li (2016) ``{Aggregate
+  earnings surprises, monetary policy, and stock returns},'' \textit{ Journal
+  of Accounting and Economics}, Vol. 62, pp. 103--120, DOI:
+  \url{http://dx.doi.org/10.1016/j.jacceco.2016.04.003}.
+
+\harvarditem[He et~al.]{He, Rong and Hu}{2014}{He2014}
+He, Wen, Maggie Rong, and Hu (2014) ``{Aggregate Earnings and Market Returns:
+  International Evidence},'' \textit{ Journal of financial and Quantative
+  Analysis}, Vol. 49, No. 4, pp. 879--901, DOI:
+  \url{http://dx.doi.org/10.1017/S0022109014000441}.
+
+\harvarditem[Hirshleifer et~al.]{Hirshleifer, Hou and
+  Teoh}{2009}{Hirshleifer2009}
+Hirshleifer, David, Kewei Hou, and Siew~Hong Teoh (2009) ``{Accruals, cash
+  flows, and aggregate stock returns},'' \textit{ Journal of Financial
+  Economics}, Vol. 91, pp. 386--406, DOI:
+  \url{http://dx.doi.org/10.1016/j.jfineco.2007.11.009}.
+
+\harvarditem[Hodge]{Hodge}{2011}{Hodge2011}
+Hodge, Andrew~W (2011) ``{Comparing NIPA Profits With S{\&}P 500 Profits},''
+  \textit{ Survey of Current Business}, Vol. 91, No. 3, pp. 22--27.
+
+\harvarditem[Konchitchki]{Konchitchki}{2011}{Konchitchki2011}
+Konchitchki, Yaniv (2011) ``{Inflation and nominal financial reporting:
+  Implications for performance and stock prices},'' \textit{ Accounting
+  Review}, Vol. 86, No. 3, pp. 1045--1085, DOI:
+  \url{http://dx.doi.org/10.2308/accr.00000044}.
+
+\harvarditem[Konchitchki]{Konchitchki}{2016}{Konchitchki2016}
+ \bysame{}  (2016) ``{Accounting Valuation and Cost of Capital Dynamics:
+  Theoretical and Empirical Macroeconomic Aspects. Discussion of Callen},''
+  \textit{ Abacus}, Vol. 52, No. 1, pp. 26--34, DOI:
+  \url{http://dx.doi.org/10.1111/abac.12071}.
+
+\harvarditem[Konchitchki and Patatoukas]{Konchitchki and
+  Patatoukas}{2014a}{Konchitchki2014a}
+Konchitchki, Yaniv and Panos~N. Patatoukas (2014a) ``{Accounting earnings and
+  gross domestic product},'' \textit{ Journal of Accounting and Economics},
+  Vol. 57, No. 1, pp. 76--88, DOI:
+  \url{http://dx.doi.org/10.1016/j.jacceco.2013.10.001}.
+
+\harvarditem[Konchitchki and Patatoukas]{Konchitchki and
+  Patatoukas}{2014b}{Konchitchki2014b}
+ \bysame{}  (2014b) ``{Taking the pulse of the real economy using financial
+  statement analysis: Implications for macro forecasting and stock
+  valuation},'' \textit{ The Accounting Review}, Vol. 89, No. 2, pp. 669--694,
+  DOI: \url{http://dx.doi.org/10.2308/accr-50632}.
+
+\harvarditem[Kothari et~al.]{Kothari, Lewellen and Warner}{2006}{Kothari2006}
+Kothari, S~P, Jonathan Lewellen, and Jerold~B Warner (2006) ``{The behavior of
+  aggregate corporate investment},'' \textit{ Journal of Financial Economics},
+  Vol. 79, pp. 537--568.
+
+\harvarditem[Li et~al.]{Li, Richardson and Tuna}{2014}{Li2014}
+Li, Ningzhong, Scott Richardson, and Irem Tuna (2014) ``{Macro to micro:
+  Country exposures, firm fundamentals and stock returns},'' \textit{ Journal
+  of Accounting and Economics}, Vol. 58, pp. 1--20, DOI:
+  \url{http://dx.doi.org/10.1016/j.jacceco.2014.04.005}.
+
+\harvarditem[Muramiya and Shiiba]{Muramiya and Shiiba}{2016}{Muramiya2016}
+Muramiya, Katsuhiko and Atsushi Shiiba (2016) 「{What Moves Firm
+  Values?}」，『第1回JARDIS Workshop 予稿集』．
+
+\harvarditem[Nallareddy et~al.]{Nallareddy, Ogneva, Berger, Donaldson and
+  Fischer}{2014}{Nallareddy2014}
+Nallareddy, Suresh, Maria Ogneva, Philip Berger, John Donaldson, and Paul
+  Fischer (2014) ``{Predicting Restatements in Macroeconomic Indicators using
+  Accounting Information},'' \textit{ Working Paper}.
+
+\harvarditem[Nissim and Penman]{Nissim and Penman}{2001}{Nissim2001}
+Nissim, Doron and Stephen~H Penman (2001) ``{Ratio Analysis and Equity
+  Valuation: From Research to Practice},'' \textit{ Review of Accounting
+  Studies}, Vol. 6, pp. 109--154.
+
+\harvarditem[Ogneva]{Ogneva}{2013}{Ogneva2013}
+Ogneva, Maria (2013) ``{Discussion of what do management earnings forecasts
+  convey about the macroeconomy?},'' \textit{ Journal of Accounting Research},
+  DOI: \url{http://dx.doi.org/10.1111/joar.12011}.
+
+\harvarditem[Ray and Brown]{Ray and Brown}{1968}{Ball1968}
+Ray, Ball. and Philip Brown (1968) ``{An Empirical Evaluation of Accounting
+  Income Numbers},'' \textit{ Journal of Accounting Research}, Vol. 6, No. 2,
+  pp. 159--178.
+
+\harvarditem[Shivakumar]{Shivakumar}{2007}{Shivakumar2007}
+Shivakumar, Lakshmanan (2007) 「{Aggregate earnings, stock market returns and
+  macroeconomic activity: A discussion of ‘does earnings guidance affect
+  market returns? The nature and information content of aggregate earnings
+  guidance'}」，『Journal of Accounting and
+  Economics』，第44巻，64--73頁，DOI：\url{http://dx.doi.org/10.1016/j.jacceco.2006.09.002}．
+
+\harvarditem[Shivakumar and Urcan]{Shivakumar and Urcan}{2014}{Shivakumar2014}
+Shivakumar, Lakshmanan and Oktay Urcan (2014) ``{Why Do Aggregate Earnings
+  Shocks Predict Future Inflation Shocks?},'' \textit{ Working Paper}.
+
+\harvarditem[Sloan]{Sloan}{1996}{Sloan1996}
+Sloan, Richard~G (1996) ``Do Stock Prices Fully Reflect Infromation in Accruals
+  and Cash Flows about Future Earnings?'' \textit{ The Accounting Review}, Vol.
+  71, No. 3, pp. 289--315, DOI: \url{http://dx.doi.org/10.2307/248290}.
+
+\harvarditem[Penman他]{Penman・(杉本・井上・梶浦}{2005}{Penman2005}
+Penman，Stephen~H.・(杉本徳栄・井上達男・梶浦昭友訳) (2005)
+  『財務諸表分析と証券評価』，白桃書房．
+
+\harvarditem[河越]{河越}{2008}{Kawagoe2008}
+河越正明 (2008)
+  「{コンセンサス予測の利便性改善に向けて--ESPフォーキャスト調査の調査項目の見直しの意義}」，『ESP
+  economy,society,policy』，第513号，50--54頁，URL：\url{http://ci.nii.ac.jp/naid/40016084566}．
+
+\harvarditem[河野・大森]{河野・大森}{2012}{河野2012}
+河野正男・大森明 (2012) 『マクロ会計入門
+  国民経済計算への会計的アプローチ』，中央経済社．
+
+\harvarditem[高山他]{高山他}{2017}{高山他2017}
+高山他 (2017) 「平成 27
+  年度国民経済計算年次推計の概要について」，『季刊国民経済計算』，第161巻，1--30頁．
+
+\harvarditem[太田他]{太田・斉藤・吉野}{2015}{太田2015}
+太田浩司・斉藤哲朗・吉野貴晶 (2015)
+  「{Feltham-Ohlsonモデルの実証研究}」，『現代ファイナンス』，第36巻，3--34頁．
+
+\harvarditem[中野]{中野}{2012}{中野2012}
+中野誠 (2012)
+  「会計研究のイノベーション」，『會計』，第182巻，第1号，28--38頁．
+
+\harvarditem[中野]{中野}{2014}{中野2014}
+ \bysamejp{}  (2014)
+  「マクロ実証会計研究への挑戦」，『會計』，第185巻，第3号，334--344頁．
+
+\harvarditem[中野]{中野}{2016}{中野2016c}
+ \bysamejp{}  (2016)
+  「利益・リターン関係の「ミクロ・マクロ・パズル」」，『企業会計』，第68巻，第4号，70--75頁．
+
+\harvarditem[中野]{中野}{2017}{中野2017b}
+ \bysamejp{}  (2017) 『マクロとミクロの実証会計』，中央経済社．
+
+\harvarditem[中野・吉永]{中野・吉永}{2016}{中野・吉永2016}
+中野誠・吉永裕登 (2016)
+  「{GDP成長率の将来予測における会計利益情報の有用性}」，『金融研究』，第35巻，第1号，1--29頁，URL：\url{http://ci.nii.ac.jp/naid/40020719958}．
+
+\harvarditem[藤原・小川]{藤原・小川}{2016}{藤原2016}
+藤原裕行・小川泰尭 (2016) 「{税務データを用いた分配側ＧＤＰの試算}」，『Working
+  Paper』．
+
+\harvarditem[權田]{權田}{2016}{權田2016}
+權田直 (2016)
+  「{四半期別GDP速報について}」，『季刊国民経済計算』，第160巻，1--9頁．
+
+\end{thebibliography}
+
