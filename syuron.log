@@ -1,4 +1,4 @@
-This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  22 SEP 2017 13:05
+This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  17 OCT 2017 21:02
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -189,82 +189,82 @@ LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
 
 ]
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 52.
+(Font)              scaled to size 11.53198pt on input line 56.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 52.
+(Font)              scaled to size 11.53198pt on input line 56.
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 52.
+(Font)              scaled to size 11.53198pt on input line 56.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 52.
+(Font)              scaled to size 11.53198pt on input line 56.
 
 [2]
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 74.
+(Font)              scaled to size 9.60999pt on input line 81.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 74.
+(Font)              scaled to size 9.60999pt on input line 81.
  [3]
 LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <10> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 87.
+(Font)              Font shape `JT1/gt/m/n' tried instead on input line 94.
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 87.
+(Font)              scaled to size 9.60999pt on input line 94.
 LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <10> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 87.
+(Font)              Font shape `JY1/gt/m/n' tried instead on input line 94.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 87.
+(Font)              scaled to size 9.60999pt on input line 94.
 LaTeX Font Info:    Font shape `OT1/ppl/bx/n' in size <10> not available
-(Font)              Font shape `OT1/ppl/b/n' tried instead on input line 87.
+(Font)              Font shape `OT1/ppl/b/n' tried instead on input line 94.
 
 
 Package natbib Warning: Citation `Konchitchki2014a、Konchitchki2014b' on page 4
- undefined on input line 87.
+ undefined on input line 94.
 
 [4]
-LaTeX Font Info:    Try loading font information for OML+zplm on input line 108
+LaTeX Font Info:    Try loading font information for OML+zplm on input line 118
 .
  (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omlzplm.fd
 File: omlzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OML/zplm.
 )
-LaTeX Font Info:    Try loading font information for OMS+zplm on input line 108
+LaTeX Font Info:    Try loading font information for OMS+zplm on input line 118
 .
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omszplm.fd
 File: omszplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMS/zplm.
 )
-LaTeX Font Info:    Try loading font information for OMX+zplm on input line 108
+LaTeX Font Info:    Try loading font information for OMX+zplm on input line 118
 .
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omxzplm.fd
 File: omxzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMX/zplm.
 )
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 7.30359pt on input line 108.
+(Font)              scaled to size 7.30359pt on input line 118.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 5.76599pt on input line 108.
-LaTeX Font Info:    Try loading font information for OT1+zplm on input line 108
+(Font)              scaled to size 5.76599pt on input line 118.
+LaTeX Font Info:    Try loading font information for OT1+zplm on input line 118
 .
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/ot1zplm.fd
 File: ot1zplm.fd 2002/09/08 Fontinst v1.914 font definitions for OT1/zplm.
 )
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 7.30359pt on input line 108.
+(Font)              scaled to size 7.30359pt on input line 118.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 4.805pt on input line 108.
+(Font)              scaled to size 4.805pt on input line 118.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 5.76599pt on input line 108.
+(Font)              scaled to size 5.76599pt on input line 118.
  [5] [6] [7] [8]
-[9] [10]
+[9] [10] [11] [12] [13]
 
-Package natbib Warning: Citation `中野2017' on page 11 undefined on input line 
-279.
+Package natbib Warning: Citation `中野2017' on page 14 undefined on input line 
+361.
 
-[11]
+[14]
 
-Package natbib Warning: Citation `中野2017' on page 12 undefined on input line 
-297.
+Package natbib Warning: Citation `中野2017' on page 15 undefined on input line 
+379.
 
-[12]
-Overfull \hbox (10.79515pt too wide) detected at line 332
+[15]
+Overfull \hbox (10.79515pt too wide) detected at line 414
  []$[]  \OML/zplm/m/it/10 GDP[] \OMS/zplm/m/n/10 ^^@ \OML/zplm/m/it/10 GDP[] \O
 T1/zplm/m/n/10 = \JY1/mc/m/n/10 α \OT1/zplm/m/n/10 + \JY1/mc/m/n/10 β[]×\OT1
 /zplm/m/n/10 ^^A\OML/zplm/m/it/10 RNOA[] \OT1/zplm/m/n/10 + \JY1/mc/m/n/10 β[]
@@ -274,7 +274,7 @@ n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 OM[]$
  []
 
 
-Overfull \hbox (1.74463pt too wide) detected at line 345
+Overfull \hbox (1.74463pt too wide) detected at line 427
  []$[]  \OML/zplm/m/it/10 F[]\OT1/zplm/m/n/10 [\OML/zplm/m/it/10 GDP[]\OT1/zplm
 /m/n/10 ] \OMS/zplm/m/n/10 ^^@ \OML/zplm/m/it/10 F[]\OT1/zplm/m/n/10 [\OML/zplm
 /m/it/10 GDP[]\OT1/zplm/m/n/10 ] = \JY1/mc/m/n/10 α \OT1/zplm/m/n/10 + \JY1/mc
@@ -284,7 +284,7 @@ JY1/mc/m/n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 ATO[] \OT1/zplm/m/n/1
  []
 
 
-Overfull \hbox (1.74463pt too wide) detected at line 352
+Overfull \hbox (1.74463pt too wide) detected at line 434
  []$[]  \OML/zplm/m/it/10 F[]\OT1/zplm/m/n/10 [\OML/zplm/m/it/10 GDP[]\OT1/zplm
 /m/n/10 ] \OMS/zplm/m/n/10 ^^@ \OML/zplm/m/it/10 F[]\OT1/zplm/m/n/10 [\OML/zplm
 /m/it/10 GDP[]\OT1/zplm/m/n/10 ] = \JY1/mc/m/n/10 α \OT1/zplm/m/n/10 + \JY1/mc
@@ -293,7 +293,7 @@ JY1/mc/m/n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 ATO[] \OT1/zplm/m/n/1
 0 + \JY1/mc/m/n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 PM[]$ 
  []
 
-[13] [14] (./syuron.bbl
+[16] [17] (./syuron.bbl
 LaTeX Font Info:    Font shape `JT1/mc/m/it' in size <10> not available
 (Font)              Font shape `JT1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
@@ -302,11 +302,11 @@ LaTeX Font Info:    Font shape `JY1/mc/m/it' in size <10> not available
 (Font)              Font shape `JY1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 9.60999pt on input line 26.
- [15] [16])
+ [18] [19])
 
 Package natbib Warning: There were undefined citations.
 
-[17] (./syuron.aux)
+[20] (./syuron.aux)
 
 LaTeX Warning: There were multiply-defined labels.
 
@@ -314,10 +314,10 @@ LaTeX Warning: There were multiply-defined labels.
 Here is how much of TeX's memory you used:
  2098 strings out of 493683
  25421 string characters out of 6152642
- 91004 words of memory out of 5000000
+ 91006 words of memory out of 5000000
  5660 multiletter control sequences out of 15000+600000
  22611 words of font info for 84 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 27i,8n,24p,980b,346s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 27i,8n,24p,1064b,346s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on syuron.dvi (17 pages, 72188 bytes).
+Output written on syuron.dvi (20 pages, 90760 bytes).
