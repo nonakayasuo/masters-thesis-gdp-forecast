@@ -354,7 +354,7 @@ SNAでは、企業会計の設備投資の計上範囲が企業会計より広�
 
 \textgt{仮説2} : 集約レベルのRNOA及びその構成要素は、実質GDP成長率の将来予測に可能である。
 
-\textgt{仮説3} : 集約レベルのRNOA及びその構成要素を活用すれば、マクロアナリストの予測誤差を縮小することが可能である。
+\textgt{仮説3} : 集約レベルのRNOA及びその構成要素を活用すれば、マクロアナリストの予測誤差を小さくすることが可能である。
 \end{flushleft}
 
 
@@ -371,12 +371,12 @@ SNAでは、企業会計の設備投資の計上範囲が企業会計より広�
 
 
 \begin{equation}
-RNOA_t = \frac{Sales_t}{Net\,Operating\,Assets_t}  - \frac{Operating\, Income\, After\ Depreciation_t}{Sales_t}
+RNOA_t = \frac{Sales_t}{Net\,Operating\,Assets_t}  \times \frac{Operating\, Income\, After\ Depreciation_t}{Sales_t}
 \end{equation}
 
 
 \begin{equation}
-PM_t = \frac{Operating\, Income\, Before\ Depreciation_t}{Sales_t}  \times \frac{Depreciation_t}{Sales_t}
+PM_t = \frac{Operating\, Income\, Before\ Depreciation_t}{Sales_t} -  \frac{Depreciation_t}{Sales_t}
 \end{equation}
 
 
@@ -444,9 +444,13 @@ TOPIX100の変遷は毎年10月末に行われるため、本稿ではQ4の時�
 はじめにt期の売上高、営業利益\footnote{IFRSやSECを採用する企業には、営業利益を算出していない企業が複数あったが、「四半期税引前利益」を用いた。}が収集可能なTOPIX100を構成している企業の四半期決算短信の損益計算書から四半期売上高、四半期営業利益を算出する。同様に貸借対照表からt期の四半期営業資産、四半期営業負債、四半期金融資産、四半期金融負債、キャッシュフロー計算書から四半期減価償却費\footnote{IFRSやSEC基準の多くの企業では、有形固定資産における減価償却費及び無形資産における償却費を区分せずに計上している。よって減価償却費の値は、有形固定資産における減価償却費及び償却費の合計値を用いた。}を抽出する。
 
 
-さらに本稿では、法人企業統計調査の財務諸表の集約会計情報を用いて分析を行った。法人企業統計調査は、
-法人企業統計においては以下のように資産・負債の定義をしている。
+さらに本稿では、「法人企業統計調査」の財務諸表の集約会計情報を用いて分析を行った。法人企業統計調査は、財務省が実施している企業活動を実態を早くするための基幹統計調査であり、資本金1000万円以上の企業を対象としている。また調査では、「年次別調査」と「四半期別調査」を行っており、毎期約2万社の法人から回答数がある。本稿では四半期別法人企業統計調査の会計情報を集約させ分析を行った。\footnote{四半期別法人企業統計調査では、調査時期を４～6月、７～9月、10～12月、1～3月と1年に4回実施しており、本稿ではそれぞれの時期をQ1、Q2、Q3、Q4とすることでTOPIX100の会計情報と同様の区分で行った。}
 
+
+法人企業統計調査は、その広範な調査数から調査結果の公表には約60日がかかる。\footnote{主な調査スケジュールは以下のとおりである。①4～6月期調査、調査時期：4月下旬～6月上旬、調査時点：5月15日、公表時期：6月15日前後　②7～9月期調査、調査時期：7月下旬～8月下旬、調査時点：8月15日、公表時期：9月10日前後　③10～12月期調査、調査時期：10月下旬～11月下旬、調査時点：11月15日、公表時期：12月10日前後　1～3月期調査、調査時期：1月下旬～3月上旬、調査時点：2月15日、公表時期：3月15日前後}
+
+
+法人企業統計においては以下のように資産・負債の定義をしている。
 
 \begin{flushleft}
 $FA_t：金融資産 = 現金・預金(当期末流動資産) + 有価証券計(当期末) + その他投資(当期末投資)$\\
@@ -489,11 +493,12 @@ GDP_{t＋1} = α + β_1×\Delta RNOA_{t,agg} + β_2 × \Delta ATO_{t,agg} + β_3
 +β_5× \Delta DEP_{t,agg} + ε_{t+1}
 \end{multline}
 
-先行研究によれば、(3)式の係数である$β_1$、$β_2$、$β_3$ 、$β_4$、$β_5$が有意に正の値をとれば、仮説1が支持されることとなり、集約レベルのRNOA及びその構成要素は、将来の実質GDP成長率の情報を有することとなる。
-
-
 
 $GDP_{t＋1}$は、t＋1期における実質GDP成長率、$\Delta RNOA_{t,agg}$は、t期における$\Delta RNOA$の集約値を、$\Delta ATO_{t,agg}$は、t期における$\Delta ATO$の集約値を、$\Delta PM_{t,agg}$は、t期における$\Delta PM$の集約値を、 $\Delta OM_{t,agg}$は、t期における $\Delta OM $の集約値を、 $\Delta DEP_{t,agg} $は、t期における$\Delta DEP$の集約値を示している。
+
+
+(3)式の係数である$β_1$、$β_2$、$β_3$ 、$β_4$、$β_5$が有意に正の値をとれば、仮説1が支持されることとなり、集約レベルのRNOA及びその構成要素は、将来の実質GDP成長率の情報を有することとなる。
+
 
 
 次に仮説2の集約レベルのRNOA及びその構成要素は、実質GDP成長率の将来予測に可能であるかを検証する。
@@ -517,17 +522,293 @@ F_t[GDP_{t＋1}] - F_{t-1}[GDP_{t＋1}] = α + β_1×\Delta RNOA_{t,agg} + β_2 
 + β_4 × \Delta OM_{t,agg} + β_5× \Delta DEP_{t,agg} + ε_{t+1}
 \end{multline}
 
+(5)式においても係数である$β_1$、$β_2$、$β_3$ 、$β_4$、$β_5$が有意に正の値をとれば、仮説3が支持され、集約レベルのRNOAのその構成要素、つまり集約会計情報を活用することでマクロアナリストの予測誤差を小さくし、より精緻な実質GDP成長率を予測が可能となることが示唆される。
 
 
 \newpage
 \section{推計結果の考察}
 \label{result}
 
+本節では、先行研究の結果との比較をしながら、推計結果の考察を行う。
 
-
-
-
-
+%集約RNOA(TOPIX100)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+rnoa        &       0.001         \\
+            &     (0.001)         \\
+[1em]
+\_cons      &       0.004\sym{**} \\
+            &     (0.002)         \\
+\hline
+\(N\)       &          31         \\
+\(R^{2}\)   &       0.010         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約OM(TOPIX100)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+om          &      -0.001         \\
+            &     (0.016)         \\
+[1em]
+\_cons      &       0.004\sym{**} \\
+            &     (0.002)         \\
+\hline
+\(N\)       &          31         \\
+\(R^{2}\)   &       0.000         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+%集約会計予測(TOPIX100)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+ato         &       0.003         \\
+            &     (0.004)         \\
+[1em]
+om          &       0.016         \\
+            &     (0.029)         \\
+[1em]
+depreciation\_sales&      -0.004         \\
+            &     (0.010)         \\
+[1em]
+\_cons      &       0.004\sym{**} \\
+            &     (0.002)         \\
+\hline
+\(N\)       &          31         \\
+\(R^{2}\)   &       0.041         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約RNOA(TOPIX100) 売上高含めず
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+rnoa        &       0.004         \\
+            &     (0.006)         \\
+[1em]
+\_cons      &       0.003\sym{*}  \\
+            &     (0.002)         \\
+\hline
+\(N\)       &          31         \\
+\(R^{2}\)   &       0.014         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約営業利益(総)(TOPIX100) 売上高含めず
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+op\_be       &       0.009         \\
+            &     (0.007)         \\
+[1em]
+\_cons      &       0.003\sym{*}  \\
+            &     (0.002)         \\
+\hline
+\(N\)       &          31         \\
+\(R^{2}\)   &       0.057         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約会計(TOPIX100) 売上高含めず
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+noa         &      -0.002         \\
+            &     (0.011)         \\
+[1em]
+op\_be       &       0.009         \\
+            &     (0.007)         \\
+[1em]
+gdp\_q       &      -0.006         \\
+            &     (0.201)         \\
+[1em]
+\_cons      &       0.003         \\
+            &     (0.002)         \\
+\hline
+\(N\)       &          31         \\
+\(R^{2}\)   &       0.058         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約RNOA(法人企業統計)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+rnoa        &       0.012\sym{**} \\
+            &     (0.006)         \\
+[1em]
+\_cons      &       0.002         \\
+            &     (0.001)         \\
+\hline
+\(N\)       &          67         \\
+\(R^{2}\)   &       0.060         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約OM(法人企業統計)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+om          &       0.031\sym{**} \\
+            &     (0.015)         \\
+[1em]
+\_cons      &       0.002         \\
+            &     (0.001)         \\
+\hline
+\(N\)       &          67         \\
+\(R^{2}\)   &       0.059         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約会計(法人企業統計)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+ato         &       0.026         \\
+            &     (0.025)         \\
+[1em]
+om          &       0.038\sym{**} \\
+            &     (0.019)         \\
+[1em]
+depreciation\_sales&      -0.035\sym{*}  \\
+            &     (0.019)         \\
+[1em]
+gdp\_q       &      -0.066         \\
+            &     (0.143)         \\
+[1em]
+\_cons      &       0.002         \\
+            &     (0.001)         \\
+\hline
+\(N\)       &          67         \\
+\(R^{2}\)   &       0.119         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約RNOA(法人企業統計)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+rnoa        &       0.021\sym{**} \\
+            &     (0.010)         \\
+[1em]
+\_cons      &       0.002         \\
+            &     (0.001)         \\
+\hline
+\(N\)       &          67         \\
+\(R^{2}\)   &       0.060         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約営業利益(総)(法人企業統計)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+op\_be       &       0.022\sym{**} \\
+            &     (0.011)         \\
+[1em]
+\_cons      &       0.002         \\
+            &     (0.001)         \\
+\hline
+\(N\)       &          67         \\
+\(R^{2}\)   &       0.064         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
+%集約会計予測(法人企業統計)
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{1}{c}}
+\hline\hline
+            &\multicolumn{1}{c}{(1)}\\
+            &\multicolumn{1}{c}{gdp\_q1}\\
+\hline
+noa         &      -0.021         \\
+            &     (0.056)         \\
+[1em]
+op\_be       &       0.021\sym{*}  \\
+            &     (0.012)         \\
+[1em]
+gdp\_q       &       0.051         \\
+            &     (0.132)         \\
+[1em]
+\_cons      &       0.002         \\
+            &     (0.001)         \\
+\hline
+\(N\)       &          67         \\
+\(R^{2}\)   &       0.069         \\
+\hline\hline
+\multicolumn{2}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}
 \newpage
 \section*{おわりに}
 \label{conclusion}
