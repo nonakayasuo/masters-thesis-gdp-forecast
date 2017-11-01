@@ -1,4 +1,4 @@
-This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  26 OCT 2017 01:27
+This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  1 NOV 2017 14:23
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -155,25 +155,25 @@ LaTeX Warning: Label `review' multiply defined.
 )
 \openout1 = `syuron.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for JY1/mc/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for JT1/mc/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for JY1/mc/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for JT1/mc/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
  (I search kanjifont definition file: . . ) (I search font definition file: .
 . . . . . . )
-LaTeX Font Info:    Try loading font information for OT1+ppl on input line 7.
+LaTeX Font Info:    Try loading font information for OT1+ppl on input line 8.
  (c:/texlive/2016/texmf-dist/tex/latex/psnfss/ot1ppl.fd
 File: ot1ppl.fd 2001/06/04 font definitions for OT1/ppl.
 )
@@ -185,515 +185,67 @@ LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
 (Font)              scaled to size 13.83836pt on input line 11.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
 (Font)              scaled to size 13.83836pt on input line 11.
-LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <10> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 17.
-LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 17.
-LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <10> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 17.
-LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 17.
-LaTeX Font Info:    Font shape `OT1/ppl/bx/n' in size <10> not available
-(Font)              Font shape `OT1/ppl/b/n' tried instead on input line 17.
-
-
-Package natbib Warning: Citation `中野・吉永2016' on page 1 undefined on input 
-line 17.
-
-
-Package natbib Warning: Citation `中野2017b' on page 1 undefined on input line 
-20.
-
-
-Package natbib Warning: Citation `Ball2015' on page 1 undefined on input line 2
-0.
-
-
-Package natbib Warning: Citation `Konchitchki2016' on page 1 undefined on input
- line 23.
-
-
-Package natbib Warning: Citation `Konchitchki2016' on page 1 undefined on input
- line 29.
-
-
-Package natbib Warning: Citation `中野2017b' on page 1 undefined on input line 
-29.
-
-
-Package natbib Warning: Citation `中野2012' on page 1 undefined on input line 3
-2.
-
-
-Package natbib Warning: Citation `中野2014' on page 1 undefined on input line 3
-2.
-
-
-Package natbib Warning: Citation `中野2017b' on page 1 undefined on input line 
-32.
-
-
-Package natbib Warning: Citation `中野・吉永2016' on page 1 undefined on input 
-line 32.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 1 undefined on inpu
-t line 35.
-
-[1
+ [1
 
 ]
-
-Package natbib Warning: Citation `Ball1968' on page 2 undefined on input line 4
-5.
-
-
-Package natbib Warning: Citation `Beaver1968' on page 2 undefined on input line
- 45.
-
-
-Package natbib Warning: Citation `中野2017b' on page 2 undefined on input line 
-48.
-
-
-Package natbib Warning: Citation `中野・吉永2016' on page 2 undefined on input 
-line 54.
-
-
-Package natbib Warning: Citation `中野2017b' on page 2 undefined on input line 
-54.
-
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 56.
+(Font)              scaled to size 11.53198pt on input line 52.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 56.
+(Font)              scaled to size 11.53198pt on input line 52.
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 56.
+(Font)              scaled to size 11.53198pt on input line 52.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 56.
-
-Package natbib Warning: Citation `Kothari2006' on page 2 undefined on input lin
-e 58.
-
-
-Package natbib Warning: Citation `Kothari2006' on page 2 undefined on input lin
-e 61.
-
-
-Package natbib Warning: Citation `Sadka2009' on page 2 undefined on input line 
-61.
-
-
-Package natbib Warning: Citation `Campbell1991' on page 2 undefined on input li
-ne 61.
-
-
-Package natbib Warning: Citation `中野2016c' on page 2 undefined on input line 
-61.
-
-
-Package natbib Warning: Citation `He2014' on page 2 undefined on input line 61.
-
-
-
-Package natbib Warning: Citation `Kothari2006' on page 2 undefined on input lin
-e 61.
-
-
-Package natbib Warning: Citation `Hirshleifer2009' on page 2 undefined on input
- line 61.
-
-
-Package natbib Warning: Citation `Hirshleifer2009' on page 2 undefined on input
- line 61.
-
-
-Package natbib Warning: Citation `Sloan1996' on page 2 undefined on input line 
-61.
+(Font)              scaled to size 11.53198pt on input line 52.
 
 [2]
-
-Package natbib Warning: Citation `中野2017b' on page 3 undefined on input line 
-64.
-
-
-Package natbib Warning: Citation `Shivakumar2007' on page 3 undefined on input 
-line 67.
-
-
-Package natbib Warning: Citation `Bonsall2013' on page 3 undefined on input lin
-e 67.
-
-
-Package natbib Warning: Citation `Ogneva2013' on page 3 undefined on input line
- 67.
-
-
-Package natbib Warning: Citation `Shivakumar2007' on page 3 undefined on input 
-line 70.
-
-
-Package natbib Warning: Citation `Shivakumar2014' on page 3 undefined on input 
-line 70.
-
-
-Package natbib Warning: Citation `Shivakumar2007' on page 3 undefined on input 
-line 70.
-
-
-Package natbib Warning: Citation `Ball2015' on page 3 undefined on input line 7
-0.
-
-
-Package natbib Warning: Citation `Konchitchki2016' on page 3 undefined on input
- line 78.
-
-
-Package natbib Warning: Citation `Konchitchki2016' on page 3 undefined on input
- line 78.
-
-
-Package natbib Warning: Citation `Konchitchki2016' on page 3 undefined on input
- line 78.
-
-
-Package natbib Warning: Citation `Konchitchki2011' on page 3 undefined on input
- line 86.
-
-
-Package natbib Warning: Citation `Barth2013' on page 3 undefined on input line 
-86.
-
-
-Package natbib Warning: Citation `Konchitchki2011' on page 3 undefined on input
- line 86.
-
-
-Package natbib Warning: Citation `Li2014' on page 3 undefined on input line 86.
-
-
-
-Package natbib Warning: Citation `Li2014' on page 3 undefined on input line 86.
-
-
-[3]
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 4 undefined on inpu
-t line 94.
-
-
-Package natbib Warning: Citation `Konchitchki2014a、Konchitchki2014b' on page 4
- undefined on input line 94.
-
-
-Package natbib Warning: Citation `Konchitchki2014a' on page 4 undefined on inpu
-t line 97.
-
-
-Package natbib Warning: Citation `Konchitchki2014a' on page 4 undefined on inpu
-t line 100.
-
-
-Package natbib Warning: Citation `中野・吉永2016' on page 4 undefined on input 
-line 100.
-
-
-Package natbib Warning: Citation `中野・吉永2016' on page 4 undefined on input 
-line 100.
-
-
-Package natbib Warning: Citation `Nallareddy2014' on page 4 undefined on input 
-line 103.
-
-
-Package natbib Warning: Citation `Defond2013' on page 4 undefined on input line
- 108.
-
-LaTeX Font Info:    Try loading font information for OML+zplm on input line 119
+LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
+(Font)              scaled to size 9.60999pt on input line 77.
+LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
+(Font)              scaled to size 9.60999pt on input line 77.
+ [3] [4]
+LaTeX Font Info:    Try loading font information for OML+zplm on input line 116
 .
-(c:/texlive/2016/texmf-dist/tex/latex/psnfss/omlzplm.fd
+ (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omlzplm.fd
 File: omlzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OML/zplm.
 )
-LaTeX Font Info:    Try loading font information for OMS+zplm on input line 119
+LaTeX Font Info:    Try loading font information for OMS+zplm on input line 116
 .
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omszplm.fd
 File: omszplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMS/zplm.
 )
-LaTeX Font Info:    Try loading font information for OMX+zplm on input line 119
+LaTeX Font Info:    Try loading font information for OMX+zplm on input line 116
 .
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omxzplm.fd
 File: omxzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMX/zplm.
 )
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 7.30359pt on input line 119.
+(Font)              scaled to size 7.30359pt on input line 116.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 5.76599pt on input line 119.
-LaTeX Font Info:    Try loading font information for OT1+zplm on input line 119
+(Font)              scaled to size 5.76599pt on input line 116.
+LaTeX Font Info:    Try loading font information for OT1+zplm on input line 116
 .
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/ot1zplm.fd
 File: ot1zplm.fd 2002/09/08 Fontinst v1.914 font definitions for OT1/zplm.
 )
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 7.30359pt on input line 119.
+(Font)              scaled to size 7.30359pt on input line 116.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 4.805pt on input line 119.
+(Font)              scaled to size 4.805pt on input line 116.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 5.76599pt on input line 119.
- [4] [5]
-LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <8> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 148.
-LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 7.68799pt on input line 148.
-LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <8> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 148.
-LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 7.68799pt on input line 148.
-LaTeX Font Info:    Font shape `OT1/ppl/bx/n' in size <8> not available
-(Font)              Font shape `OT1/ppl/b/n' tried instead on input line 148.
-
-
-Package natbib Warning: Citation `河野2012' on page 6 undefined on input line 1
-48.
-
-
-Package natbib Warning: Citation `河野2012' on page 6 undefined on input line 1
-54.
-
-[6]
-
-Package natbib Warning: Citation `河野2012' on page 7 undefined on input line 1
-74.
-
-
-Package natbib Warning: Citation `藤原2016' on page 7 undefined on input line 1
-74.
-
-
-Package natbib Warning: Citation `Hodge2011' on page 7 undefined on input line 
-177.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 7 undefined on inpu
-t line 177.
-
-
-Package natbib Warning: Citation `Dichev2013' on page 7 undefined on input line
- 177.
-
-[7] [8] [9]
-
-Package natbib Warning: Citation `藤原2016' on page 10 undefined on input line 
-232.
-
-
-Package natbib Warning: Citation `河野2012' on page 10 undefined on input line 
-238.
-
-
-Package natbib Warning: Citation `藤原2016' on page 10 undefined on input line 
-241.
-
-
-Package natbib Warning: Citation `藤原2016' on page 10 undefined on input line 
-247.
-
-
-Package natbib Warning: Citation `藤原2016' on page 10 undefined on input line 
-250.
-
-[10]
-
-Package natbib Warning: Citation `Nissim2001' on page 11 undefined on input lin
-e 262.
-
-
-Package natbib Warning: Citation `高山他2017' on page 11 undefined on input lin
-e 271.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 11 undefined on inp
-ut line 277.
-
-[11]
+(Font)              scaled to size 5.76599pt on input line 116.
+ [5] [6] [7] [8]
+[9] [10]
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a0 in font pplr7t!
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a1 in font pplr7t!
-
-
-Package natbib Warning: Citation `權田2016' on page 12 undefined on input line 
-293.
-
-
-Package natbib Warning: Citation `Gallo2016' on page 12 undefined on input line
- 302.
-
-
-Package natbib Warning: Citation `Konchitchki2014a' on page 12 undefined on inp
-ut line 302.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 12 undefined on inp
-ut line 302.
-
-
-Package natbib Warning: Citation `中野2017' on page 12 undefined on input line 
-305.
-
-
-Package natbib Warning: Citation `Konchitchki2014a、中野2017' on page 12 undefi
-ned on input line 311.
-
-
-Package natbib Warning: Citation `Konchitchki2014a' on page 12 undefined on inp
-ut line 314.
-
-
-Package natbib Warning: Citation `中野2017' on page 12 undefined on input line 
-314.
-
-[12]
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 13 undefined on inp
-ut line 317.
-
-
-Package natbib Warning: Citation `中野2017' on page 13 undefined on input line 
-320.
-
-
-Package natbib Warning: Citation `中野2017' on page 13 undefined on input line 
-323.
-
-
-Package natbib Warning: Citation `Konchitchki2014a' on page 13 undefined on inp
-ut line 326.
-
-
-Package natbib Warning: Citation `中野・吉永2016' on page 13 undefined on input
- line 326.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 13 undefined on inp
-ut line 326.
-
-
-Package natbib Warning: Citation `中野2017' on page 13 undefined on input line 
-329.
-
-
-Package natbib Warning: Citation `Kothari2006' on page 13 undefined on input li
-ne 332.
-
-
-Package natbib Warning: Citation `中野2017' on page 13 undefined on input line 
-332.
-
-[13]
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 14 undefined on inp
-ut line 345.
-
-
-Package natbib Warning: Citation `Nissim2001' on page 14 undefined on input lin
-e 345.
-
-
-Package natbib Warning: Citation `Penman2005' on page 14 undefined on input lin
-e 345.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 14 undefined on inp
-ut line 348.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 14 undefined on inp
-ut line 348.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 14 undefined on inp
-ut line 351.
-
-[14]
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 15 undefined on inp
-ut line 365.
-
-
-Package natbib Warning: Citation `太田2015' on page 15 undefined on input line 
-381.
-
-
-Package natbib Warning: Citation `Muramiya2016' on page 15 undefined on input l
-ine 381.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 15 undefined on inp
-ut line 392.
-
-
-Package natbib Warning: Citation `Nissim2001' on page 15 undefined on input lin
-e 392.
-
-
-Package natbib Warning: Citation `藤原2016' on page 15 undefined on input line 
-395.
-
-[15]
-
-Package natbib Warning: Citation `Dichev2013' on page 16 undefined on input lin
-e 397.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 16 undefined on inp
-ut line 410.
-
-
-Package natbib Warning: Citation `中野2017' on page 16 undefined on input line 
-410.
-
-
-Package natbib Warning: Citation `中野・吉永2016' on page 16 undefined on input
- line 410.
-
-
-Package natbib Warning: Citation `中野・吉永2016' on page 16 undefined on input
- line 428.
-
-
-Package natbib Warning: Citation `中野2017' on page 16 undefined on input line 
-428.
-
-[16]
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 17 undefined on inp
-ut line 440.
-
-
-Package natbib Warning: Citation `Konchitchki2014b' on page 17 undefined on inp
-ut line 443.
-
-
-Package natbib Warning: Citation `Kawagoe2008' on page 17 undefined on input li
-ne 443.
-
-
-Overfull \hbox (10.79515pt too wide) detected at line 466
- []$[]  \OML/zplm/m/it/10 GDP[] \OMS/zplm/m/n/10 ^^@ \OML/zplm/m/it/10 GDP[] \O
-T1/zplm/m/n/10 = \JY1/mc/m/n/10 α \OT1/zplm/m/n/10 + \JY1/mc/m/n/10 β[]×\OT1
-/zplm/m/n/10 ^^A\OML/zplm/m/it/10 RNOA[] \OT1/zplm/m/n/10 + \JY1/mc/m/n/10 β[]
-×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 ATO[] \OT1/zplm/m/n/10 + \JY1/mc/m/n/10
- β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 PM[] \OT1/zplm/m/n/10 + \JY1/mc/m/
-n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 OM[]$ 
- []
-
-[17]
-Overfull \hbox (1.74463pt too wide) detected at line 479
+ [11] [12] [13] [14] [15] [16] [17] [18]
+Overfull \hbox (1.74463pt too wide) detected at line 518
  []$[]  \OML/zplm/m/it/10 F[]\OT1/zplm/m/n/10 [\OML/zplm/m/it/10 GDP[]\OT1/zplm
 /m/n/10 ] \OMS/zplm/m/n/10 ^^@ \OML/zplm/m/it/10 F[]\OT1/zplm/m/n/10 [\OML/zplm
 /m/it/10 GDP[]\OT1/zplm/m/n/10 ] = \JY1/mc/m/n/10 α \OT1/zplm/m/n/10 + \JY1/mc
@@ -702,17 +254,7 @@ JY1/mc/m/n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 ATO[] \OT1/zplm/m/n/1
 0 + \JY1/mc/m/n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 PM[]$ 
  []
 
-
-Overfull \hbox (1.74463pt too wide) detected at line 486
- []$[]  \OML/zplm/m/it/10 F[]\OT1/zplm/m/n/10 [\OML/zplm/m/it/10 GDP[]\OT1/zplm
-/m/n/10 ] \OMS/zplm/m/n/10 ^^@ \OML/zplm/m/it/10 F[]\OT1/zplm/m/n/10 [\OML/zplm
-/m/it/10 GDP[]\OT1/zplm/m/n/10 ] = \JY1/mc/m/n/10 α \OT1/zplm/m/n/10 + \JY1/mc
-/m/n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 RNOA[] \OT1/zplm/m/n/10 + \
-JY1/mc/m/n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 ATO[] \OT1/zplm/m/n/1
-0 + \JY1/mc/m/n/10 β[]×\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 PM[]$ 
- []
-
-[18] [19] (./syuron.bbl
+[19] [20] (./syuron.bbl
 LaTeX Font Info:    Font shape `JT1/mc/m/it' in size <10> not available
 (Font)              Font shape `JT1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
@@ -721,27 +263,18 @@ LaTeX Font Info:    Font shape `JY1/mc/m/it' in size <10> not available
 (Font)              Font shape `JY1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 9.60999pt on input line 26.
- [20] [21])
-
-Package natbib Warning: There were undefined citations.
-
-[22] (./syuron.aux
-
-Package natbib Warning: Citation(s) may have changed.
-(natbib)                Rerun to get citations correct.
-
-)
+ [21] [22]) [23] (./syuron.aux)
 
 LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 2103 strings out of 493683
- 25500 string characters out of 6152642
- 90073 words of memory out of 5000000
- 5665 multiletter control sequences out of 15000+600000
- 23272 words of font info for 87 fonts, out of 8000000 for 9000
+ 2091 strings out of 493683
+ 25306 string characters out of 6152642
+ 91035 words of memory out of 5000000
+ 5654 multiletter control sequences out of 15000+600000
+ 22231 words of font info for 83 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 27i,8n,23p,1064b,382s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 27i,8n,24p,962b,346s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on syuron.dvi (22 pages, 100008 bytes).
+Output written on syuron.dvi (23 pages, 105168 bytes).

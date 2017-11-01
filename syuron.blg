@@ -18,8 +18,6 @@ I was expecting a `,' or a `}'---line 58 of file bunken.bib
  : @article{河越 
  :               正明,
 I'm skipping whatever remains of this entry
-Warning--I didn't find a database entry for "Konchitchki2014a、Konchitchki2014b"
-Warning--I didn't find a database entry for "中野2017"
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 12000 items from 9000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
@@ -47,7 +45,7 @@ Warning--there's a number but no volume in Kawagoe2008
 Warning--there is no volume, number, and pages in 藤原2016
 You've used 38 entries,
             9741 wiz_defined-function locations,
-            2031 strings with 18348 characters,
+            2028 strings with 18272 characters,
 and the built_in function-call counts, 60633 in all, are:
 = -- 9795
 > -- 1360
