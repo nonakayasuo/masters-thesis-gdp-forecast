@@ -45,24 +45,24 @@ Warning--there's a number but no volume in Kawagoe2008
 Warning--there is no volume, number, and pages in 藤原2016
 You've used 38 entries,
             9741 wiz_defined-function locations,
-            2028 strings with 18272 characters,
-and the built_in function-call counts, 60633 in all, are:
-= -- 9795
+            2032 strings with 18377 characters,
+and the built_in function-call counts, 60854 in all, are:
+= -- 9836
 > -- 1360
 < -- 95
 + -- 481
 - -- 440
-* -- 2511
-:= -- 7634
+* -- 2524
+:= -- 7659
 add.period$ -- 24
 call.type$ -- 38
 change.case$ -- 264
 chr.to.int$ -- 37
 cite$ -- 46
-duplicate$ -- 1700
-empty$ -- 3420
-format.name$ -- 641
-if$ -- 16765
+duplicate$ -- 1703
+empty$ -- 3426
+format.name$ -- 639
+if$ -- 16823
 int.to.chr$ -- 1
 int.to.str$ -- 0
 missing$ -- 0
@@ -70,19 +70,19 @@ newline$ -- 138
 num.names$ -- 308
 pop$ -- 855
 preamble$ -- 1
-purify$ -- 348
+purify$ -- 353
 quote$ -- 0
-skip$ -- 5434
+skip$ -- 5460
 stack$ -- 0
-substring$ -- 4990
-swap$ -- 207
-text.length$ -- 115
-text.prefix$ -- 84
+substring$ -- 5014
+swap$ -- 209
+text.length$ -- 121
+text.prefix$ -- 89
 top$ -- 0
-type$ -- 440
+type$ -- 441
 warning$ -- 8
 while$ -- 316
 width$ -- 0
-write$ -- 598
-is.kanji.str$ -- 1539
+write$ -- 599
+is.kanji.str$ -- 1546
 (There were 8 error messages)
