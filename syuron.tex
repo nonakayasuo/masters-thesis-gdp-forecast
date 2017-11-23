@@ -343,7 +343,7 @@ SNAでは、企業会計の設備投資の計上範囲が企業会計より広�
 \begin{flushleft}
 \textgt{仮説1 : 集約レベルのRNOA及びその構成要素は、将来の実質GDP成長率の情報を有する。}
 
-\textgt{仮説2 : 集約レベルのRNOA及びその構成要素を活用すれば、実質GDP成長率の将来予測が可能である。}
+\textgt{仮説2 : 集約レベルのRNOA及びその構成要素は、実質GDP成長率の将来予測に有用である。}
 
 \textgt{仮説3 : 集約レベルのRNOA及びその構成要素を活用すれば、マクロアナリストによる実質GDP成長率の将来予測に貢献することが可能である。}
 \end{flushleft}
@@ -385,17 +385,17 @@ SNAでは、企業会計の設備投資の計上範囲が企業会計より広�
 
 
 \begin{equation}
-RNOA_t = \frac{Sales_t}{Net\,Operating\,Assets_t}  \times \frac{Operating\, Income\, After\ Depreciation_t}{Sales_t}
+RNOA_t = \frac{Sales_t}{Net\,Operating\,Assets_t}  \times \frac{Operating\, Income\, After\ Depreciation_t}{Sales_t} \label{eq:RNOA}
 \end{equation}
 
 
 \begin{equation}
-PM_t = \frac{Operating\, Income\, Before\ Depreciation_t}{Sales_t} -  \frac{Depreciation_t}{Sales_t}
-\end{equation}
+PM_t = \frac{Operating\, Income\, Before\ Depreciation_t}{Sales_t} -  \frac{Depreciation_t}{Sales_t}\label{eq:PM}
+\end{equation} 
 
 
 
-ここでt期の正味営業利益率($RNOA$、以下、$RNOA$と示す)である$RNOA_t$と$RNOA_t$を構成する要素について解説する。$RNOA_t$は正味営業資産回転率(Sales/NOA、以下、$ATO$と示す)と減価償却費控除後利益率(OI-AD/Sales、以下、$PM$と示す)に分解される。さらに$PM_{t}$は減価償却費控除前利益率(OI-BD/Sales、以下、$OM$と示す)と売上高減価償却費率($Depreciation/Sales$、以下$DEP$と示す)に分解される\citep{Konchitchki2014b}。
+ここで(\ref{eq:RNOA})式と(\ref{eq:PM})式におけるt期の正味営業利益率($RNOA$、以下、$RNOA$と示す)である$RNOA_t$と$RNOA_t$を構成する要素について解説する。$RNOA_t$は正味営業資産回転率(Sales/NOA、以下、$ATO$と示す)と減価償却費控除後利益率(OI-AD/Sales、以下、$PM$と示す)に分解される。さらに$PM_{t}$は減価償却費控除前利益率(OI-BD/Sales、以下、$OM$と示す)と売上高減価償却費率($Depreciation/Sales$、以下$DEP$と示す)に分解される\citep{Konchitchki2014b}。
 
 
 $RNOA_t$の構成要素の各変数の定義は、企業活動を事業活動と金融活動という2つの活動に分け、貸借対照表を組み換えることによって求められる。最初に資産・負債の各項目から金融活動に関するものを金融資産$FA_t$ならびに金融負債$FL_t$として定義する。
@@ -440,10 +440,10 @@ $LT\_FL_t = 長期借入金・社債・転換社債(C01058) + 非連結子会社
 t期の売上高、営業利益\footnote{国際会計基準や米国基準を採用する企業には、営業利益を算出していない企業が複数あったが、その場合には営業利益の代わりとして「四半期税引前利益」を用いた。}が収集可能なTOPIX100を構成している企業の四半期決算短信の損益計算書から四半期売上高、四半期営業利益を算出する。同様に貸借対照表からt期の四半期営業資産、四半期営業負債、四半期金融資産、四半期金融負債、キャッシュフロー計算書から四半期減価償却費\footnote{国際会計基準や米国基準の多くの企業では、有形固定資産における減価償却費及び無形資産における償却費を区分せずに計上している。よって減価償却費の値は、有形固定資産における減価償却費及び償却費の合計値を用いた。}を抽出する。
 
 
-次に抽出した四半期会計情報に(1)、(2)式を用いて $RNOA_{t}$及びその構成要素の変数を求める。こうして算出された$RNOA_{t}$及びその構成要素変数に「X-12-ARIMA」を用いた季節調整をかけた系列を求めた。
+次に抽出した四半期会計情報に(\ref{eq:RNOA})、(\ref{eq:PM})式を用いて $RNOA_{t}$及びその構成要素の変数を求める。こうして算出された$RNOA_{t}$及びその構成要素変数に「X-12-ARIMA」を用いた季節調整をかけた系列を求めた。
 
 
-また先行研究では、営業利益を売上高で除することで$OM$や$PM$といった比率を用いて実質GDP成長率の予測を行っているが、さらに本稿ではよりGDPの概念に近づけるため、売上高を(1)、(2)式から除外し、減価償却費控除前営業利益、減価償却費控除後利益、$NOA$、減価償却費を用いていても分析を行っている。これらの変数は、(1)、(2)式の変数と区別するため、減価償却費控除前営業利益を$OP_BE_t$、減価償却費控除後営業利益を$OP_AF_t$、NOAを$NOA_t$、減価償却費を$DEP2_t$として分析を行った。
+また先行研究では、営業利益を売上高で除することで$OM$や$PM$といった比率を用いて実質GDP成長率の予測を行っているが、さらに本稿ではよりGDPの概念に近づけるため、売上高を(1)、(2)式から除外し、減価償却費控除前営業利益、減価償却費控除後利益、$NOA$、減価償却費を用いていても分析を行っている。これらの変数は、(1)、(2)式の変数と区別するため、減価償却費控除前営業利益を$OPBE_t$、減価償却費控除後営業利益を$OP_t$、NOAを$NOA_t$、減価償却費を$DEP2_t$として分析を行った。
 
 
 $\Delta RNOA_t$は、t期における$RNOA_t$とt-1期おける$RNOA_{t-1}$の差分によって算出している。他の$RNOA_t$の構成要素である変数も同様の算出を行っている。
@@ -498,7 +498,7 @@ $LT\_FL_t = 長期借入金計(当期末固定負債) + 社債(当期末固定�
 
 \begin{table}[hbtp]
   \caption{本稿の分析における変数一覧}
-  \label{table:data_type}
+  \label{tb:data_type}
   \centering
   \small
   \begin{tabular}{lcl}
@@ -517,7 +517,7 @@ $LT\_FL_t = 長期借入金計(当期末固定負債) + 社債(当期末固定�
     			& $\Delta RNOA2_{t,agg}$ & t期におけるRNOAの前期からの変化量 \\
     			&  $\Delta NOA_{t,agg}$ &  t期におけるNOAの前期からの変化量  \\
     			&  $\Delta OPBE_{t,agg}$ &  t期における減価償却費控除前利益前期からの変化量 \\
-    			&  $\Delta OPAF_{t,agg}$ & t期における減価償却費控除後利益の前期からの変化量 \\
+    			&  $\Delta OP_{t,agg}$ & t期における減価償却費控除後利益の前期からの変化量 \\
     			&  $\Delta DEP2_{t,agg}$ & t期における減価償却費の前期からの変化量 \\
     \hline
   \end{tabular}
@@ -527,68 +527,66 @@ $LT\_FL_t = 長期借入金計(当期末固定負債) + 社債(当期末固定�
 \subsection{相関係数と記述統計量}
 \label{correlation}
 
-表2に被説明変数と各説明変数のピアソンの積率相関係数、表3に記述統計量を示している。表2では、予測対象である実質GDP成長率と予測変数である各説明変数との相関係数を表している。各分析に用いる予測変数のVIFが0を下回ることを確認している。
+表2に被説明変数と各説明変数のピアソンの積率相関係数、表3に記述統計量を示している。表2では、予測対象である実質GDP成長率と予測変数である各説明変数との相関係数を表している。各分析に用いる予測変数のVIFが10を下回ることを確認している。
 
 
-本稿においては分析を行う前に分析に使用する全ての変数に対して、augmented Dickey-Fuller検定及びPhillips-Perron検定を行って単位根の有無を確認している。検定の結果、全ての変数で単位根を持つという帰無仮説は1\%水準で棄却されている(表掲なし)。
+本稿においては分析を行う前に分析に使用する全ての変数に対して、augmented Dickey-Fuller検定及びPhillips-Perron検定を行って単位根の有無を確認している。検定の結果、全ての変数で単位根を持つという帰無仮説は1\%水準で棄却されている(表掲略)。
 
 \subsection{リサーチ・デザイン}
 \label{desingn}
 
-はじめに、仮説1の集約レベルのRNOA及びその構成要素は、将来の実質GDP成長率の情報を有するかを検証する。
-\\*
-\textgt{t+1時点における$GDP_{t+1}$は、t期の集約会計情報を有している。}
+はじめに、仮説1の集約レベルのRNOA及びその構成要素は、将来の実質GDP成長率の情報を有するかを(\ref{eq:zhohou})式を用いて検証する。
+
 
 \begin{equation}
-GDP_{t＋1} =α + \sum_{i} β_i ×\Delta Profitability Ratio_{t,agg} +ε_{t+1} 
+GDP_{t＋1} =α + \sum_{i} β_i ×\Delta Profitability Ratio_{t,agg} +ε_{t+1} \label{eq:zhohou}
 \end{equation}
 
 
-(3)式では、$\Delta Profitability Ratio_{t,agg}$の部分に$\Delta Profitability Ratio_{t,agg}$においてTOPIX100を構成する企業における$β_1×\Delta RNOA_{t,agg}$、$β_1×\Delta ATO_{t,agg}$、$β_1×\Delta PM_{t,agg}$、$β_1×\Delta ATO_{t,agg}$ +$β_2 ×\Delta OM_{t,agg}$ +$β_3 ×\Delta DEP_{t,agg}$を入れて分析を行っている。\footnote{法人企業統計調査の集約レベルのデータにおいては、$\Delta Profitability Ratio_{t,mof}$としている。}以下(4)、(5)、(6)式においても同様としている。
+(\label{eq:zhohou})式では、$\Delta Profitability Ratio_{t,agg}$の部分に$\Delta Profitability Ratio_{t,agg}$においてTOPIX100を構成する企業における$β_1×\Delta RNOA_{t,agg}$、$β_1×\Delta ATO_{t,agg}$、$β_1×\Delta PM_{t,agg}$、$β_1×\Delta ATO_{t,agg}$ +$β_2 ×\Delta OM_{t,agg}$ +$β_3 ×\Delta DEP_{t,agg}$を入れて分析を行っている。\footnote{法人企業統計調査の集約レベルのデータにおいては、$\Delta Profitability Ratio_{t,mof}$としている。}以下(\ref{eq:yosoku})、(\ref{eq:espf zyohou})、(\ref{eq:espf syusei})式においても同様の分析をしている。
 
 
 各式の係数である$β_1$、$β_2$、$β_3$ が有意に正の値をとれば、仮説1が支持されることとなり、集約レベルのRNOA及びその構成要素は、将来の実質GDP成長率の情報を有することとなる。
 
 
 
-次に(4)式で仮説2の集約レベルのRNOA及びその構成要素は、実質GDP成長率の将来予測に可能であるかを検証する。
+次に(\ref{eq:yosoku})式で仮説2の集約レベルのRNOA及びその構成要素は、実質GDP成長率の将来予測に有用かを検証する。
 
-
-\textgt{t期の集約会計情報は、t+1時点における$GDP_{t+1}$を予測可能である。}
-
-\begin{equation}
-GDP_{t＋1} = α + \sum_{i} β_i ×\Delta Profitability Ratio_{t,agg}  + GDP_{t} +ε_{t+1}
-\end{equation}
-
-
-(4)式では、(3)式と同様に係数である$β_1$、$β_2$、$β_3$が有意に正の値をとれば、仮説2が支持され、集約レベルのRNOAのその構成要素が同時期に公表される実質GDP成長率と異なる増分的な情報を有することとなる。
-
-
-最後に仮説3の 集約レベルのRNOA及びその構成要素を活用すれば、マクロアナリストによる実質GDP成長率の将来予測に貢献することが可能であるかを(5)式、(6)式で検証する。
 
 
 \begin{equation}
-F_t[GDP_{t＋1}] - F_{t-1}[GDP_{t＋1}] = α + \sum_{i} β_i ×\Delta Profitability Ratio_{t,agg}  + ε_{t+1}
+GDP_{t＋1} = α + \sum_{i} β_i ×\Delta Profitability Ratio_{t,agg}  + GDP_{t} +ε_{t+1} \label{eq:yosoku}
+\end{equation}
+
+
+(\ref{eq:yosoku})式では、(\ref{eq:zhohou})式と同様に係数である$β_1$、$β_2$、$β_3$が有意に正の値をとれば、仮説2が支持され、集約レベルのRNOAのその構成要素が同時期に公表される実質GDP成長率と異なる増分的な情報を有することとなり、集約レベルのRNOA及びその構成要素が実質GDP成長率の将来予測に有用であることが確認できる。
+
+
+最後に仮説3の 集約レベルのRNOA及びその構成要素を活用すれば、マクロアナリストによる実質GDP成長率の将来予測に貢献することが可能であるかを\ref{eq:espf zyohou}))式、(\ref{eq:espf syusei})式で検証する。
+
+
+\begin{equation}
+F_t[GDP_{t＋1}] - F_{t-1}[GDP_{t＋1}] = α + \sum_{i} β_i ×\Delta Profitability Ratio_{t,agg}  + ε_{t+1} \label{eq:espf zyohou}
 \end{equation}
 
 
 \begin{equation}
-GDP_{t＋1} - F_t[GDP_{t＋1}] = α + \sum_{i} β_i ×\Delta Profitability Ratio_{t,agg}  + ε_{t+1}
+GDP_{t＋1} - F_t[GDP_{t＋1}] = α + \sum_{i} β_i ×\Delta Profitability Ratio_{t,agg}  + ε_{t+1} \label{eq:espf syusei}
 \end{equation}
 
 
-(5)式においても係数である$β_1$、$β_2$、$β_3$ が有意に正の値をとれば、仮説3が支持され、集約レベルのRNOAのその構成要素の会計情報がマクロアナリストによる将来の実質GDP成長率の予測修正に活用されていることが確認できる。
+(\ref{eq:espf zyohou})式においても係数である$β_1$、$β_2$、$β_3$ が有意に正の値をとれば、仮説3が支持され、集約レベルのRNOAのその構成要素の会計情報がマクロアナリストによる将来の実質GDP成長率の予測修正に活用されていることが確認できる。
 
 
-さらに(6)において$β_1$、$β_2$、$β_3$ が被説明変数と有意に正の関係を示せば、実質GDP成長率の実績値と予測値のかい離が集約レベルのRNOAのその構成要素の会計情報で説明できることが説明できる。つまり集約レベルのRNOAのその構成要素の会計情報を活用することでマクロアナリストの将来予測に貢献することができ、より精緻な実質GDP成長率を予測が可能となることが示唆される。
+さらに(\ref{eq:espf syusei})式において$β_1$、$β_2$、$β_3$ が被説明変数と有意に正の関係を示せば、実質GDP成長率の実績値と予測値のかい離幅、つまり予測誤差が集約レベルのRNOAとその構成要素の会計情報で説明できることが確認できる。つまり集約レベルのRNOAのその構成要素の会計情報を活用することでマクロアナリストの将来予測に貢献することができ、より精緻な実質GDP成長率を予測が可能となることが示唆される。
 
 
-本稿では、(3)、(4)、(5)、(6)式において、全てのモデルに対しDurbin-Watson検定で系列相関を有無を確認した後に、不均一分散と系列相関の修正に有用なNewey and West検定を行っている。\footnote{サンプルの大きさの違いから$\Delta Profitability Ratio_{t,agg}$ において、ラグを2とし、$\Delta Profitability Ratio_{t,mof}$においてはラグを3としている。}
+本稿では、(\ref{eq:zhohou})、(\ref{eq:yosoku})、(\ref{eq:espf zyohou})、(\ref{eq:espf syusei})式において、全てのモデルに対しDurbin-Watson検定で系列相関を有無を確認した後に、不均一分散と系列相関の修正に有用なNewey and West検定を行っている。\footnote{Newey and West検定を行うにあたり、TOPI100のサンプルと法人企業統計調査サンプルの大きさの違いから$\Delta Profitability Ratio_{t,agg}$ においては、ラグを2とし、$\Delta Profitability Ratio_{t,mof}$においてはラグを3として修正している。}
 
 
 \newpage
 \section{推計結果の考察}
-\label{result}
+\label{results}
 
 本節では、先行研究の結果との比較をしながら、推計結果の考察を述べる。
 
@@ -599,62 +597,238 @@ GDP_{t＋1} - F_t[GDP_{t＋1}] = α + \sum_{i} β_i ×\Delta Profitability Ratio
 \begin{table}[hbtp]
   \caption{各予測変数は、将来の実質GDP成長率の情報を有しているか}
   {PanelA: TOPIX100における予測変数と予測対象の関係}
-  \label{TOPIX100 agg1}
+  \label{tb:TOPIX100 agg1}
   \centering
 \setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
 \small
 \begin{tabular}{lccccc} \hline
 VARIABLES &  &  & $GDP_{t＋1}$ &  &  \\ \hline
- & (1) & (2) & (3) & (4) & (5) \\ \hline
-$\Delta RNOA_{t,agg}$ & 0.000568 &  &  &  &  \\
- t-statistic& (0.896) &  &  &  &  \\
-$\Delta ATO_{t,agg}$ &  & 0.00207* & 0.00207* &  & 0.00370 \\
- t-statistic &  & (1.929) & (1.929) &  & (1.162) \\
-$\Delta OM_{t,agg}$ &  &  &  & -0.00128 & 0.0184 \\
- t-statistic &  &  &  & (-0.0860) & (0.750) \\
-$\Delta DEP_{t,agg}$ &  &  &  &  & -0.00448 \\
- t-statistic &  &  &  &  & (-0.579) \\
-α & 0.00397** & 0.00411** & 0.00411** & 0.00386** & 0.00434** \\
- t-statistic & (2.411) & (2.563) & (2.563) & (2.428) & (2.471) \\
-N & 31 & 31 & 31 & 31 & 31 \\
- Adj $R^2$ & . & . & . & . & . \\ \hline
-\multicolumn{6}{l}{$GDP_{t＋1}$を被説明変数、$\Delta RNOA_{t,agg}$、$\Delta ATO_{t,agg}$、$\Delta PM_{t,agg}$、$\Delta ATO_{t,agg}$ 、} \\
-\multicolumn{6}{l}{$\Delta OM_{t,agg}$ 、$\Delta DEP_{t,agg}$を説明変数としてTOPIX100を構成する集約レベルの会計情報データにおいて} \\
-\multicolumn{6}{l}{仮説1の検証を行っている。サンプル期間は2009Q2～2016Q4である。時系列分析で回帰を行っており、} \\
-\multicolumn{6}{l}{全てのモデルにおいてDurbin-Watson検定で系列相関を有無を確認した後に、Newey and West検定で標準誤差} \\
-\multicolumn{6}{l}{を修正している。表中の\par {***}、\par {**}、\par{*}は両側検定で1\%、5\%、10\%で有意であることを表している。} \\
+ & (1) & (2) & (3) & (4)  \\ \hline
+$\Delta RNOA_{t,agg}$ & 0.000568 &  &  &   \\
+ t-statistic& (0.896) &  &  &   \\
+$\Delta ATO_{t,agg}$ &  & 0.00207* &  & 0.00370  \\
+ t-statistic &  & (1.929) &  & (1.162) &  \\
+$\Delta PM_{t,agg}$ &  &  & -0.00128 &  &  \\
+ t-statistic &  &  & (-0.0860) &  &  \\
+$\Delta OM_{t,agg}$ &  &  &  & 0.0184  \\
+ t-statistic &  &  &  & (0.750)  \\
+$\Delta DEP_{t,agg}$ &  &  &  & -0.00448  \\
+ t-statistic &  &  &  & (-0.579)  \\
+α & 0.00397** & 0.00411** & 0.00386** & 0.00434**  \\
+ t-statistic & (2.411) & (2.563) & (2.428) & (2.471)  \\
+N & 31 & 31 & 31 & 31  \\
+ Adj $R^2$ & -0.0281 & -0.0027 & -0.0345 & -0.0620  \\ \hline
+\multicolumn{6}{l}{}
 \end{tabular}
 \end{table}
 
 $GDP_{t＋1}$を被説明変数、$\Delta RNOA_{t,agg}$、$\Delta ATO_{t,agg}$、$\Delta PM_{t,agg}$、$\Delta ATO_{t,agg}$ 、$\Delta OM_{t,agg}$ 、$\Delta DEP_{t,agg}$を説明変数としてTOPIX100を構成する集約レベルの会計情報データにおいて仮説1の検証を行っている。時系列分析で回帰を行っており、全てのモデルにおいてDurbin-Watson検定で系列相関を有無を確認した後に、Newey and West検定で標準誤差を修正している。表中の***、**、*は両側検定で1\%、5\%、10\%で有意であることを表している。サンプル期間は2009Q2～2016Q4である。
 
-表2では、TOPIX100における集約レベルのRNOA及びその構成要素の会計情報を(3)式で分析を行うと、$\Delta RNOA_{t,agg}$、$\Delta PM_{t,agg}$、$\Delta OM_{t,agg}$は係数の符号は正であるものの、全ての変数において有意な結果とはならなかった。また$\Delta DEP_{t,agg}$は、先行研究と異なり、係数は負となった。$\Delta ATO_{t,agg}$は、先行研究と同様に有意な結果とならなかった。売上高を除いた$\Delta RNOA2_{t,agg}$、$\Delta OP_BE_{t,agg}$、$\Delta OP_AF_{t,agg}$、$\Delta DEP2_{t,agg}$においても結果に大きな差異はなかった。
+\begin{table}[hbtp]
+  \caption{各予測変数は、将来の実質GDP成長率の情報を有しているか}
+  {PanelA2: TOPIX100における予測変数と予測対象の関係(売上高を除く)}
+  \label{tb:TOPIX100 agg2}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lccccc} \hline
+VARIABLES &  &  & $GDP_{t＋1}$ &  &  \\ \hline
+ & (1) & (2) & (3) & (4)  \\ \hline
+$\Delta RNOA_{t,agg}$ & 0.00348 &  &  &   \\
+ t-statistic& (0.953) &  &  &   \\
+$\Delta NOA_{t,agg}$ &  & -0.00302 &  & -0.00213  \\
+ t-statistic &  & (-0.392) &  & (-0.289)&  \\
+$\Delta OP_{t,agg}$ &  &  & 0.00557 &  &  \\
+ t-statistic &  &  & (-0.0860) &  &  \\
+$\Delta OPBE_{t,agg}$ &  &  &  & 0.00977  \\
+ t-statistic &  &  &  & (1.274) \\
+$\Delta DEP2_{t,agg}$ &  &  &  & -0.00860 \\
+ t-statistic &  &  &  & (-0.160)  \\
+α & 0.00354** & 0.00391** & 0.00346** & 0.00322*  \\
+ t-statistic & (2.172) &  (2.311) &  (2.148) & (1.806)  \\
+N & 31 & 31 & 31 & 31  \\
+ Adj $R^2$ & -0.0219 & -0.0313 & -0.0079 & -0.0411  \\ \hline
+\multicolumn{6}{l}{}
+\end{tabular}
+\end{table}
+
+\begin{table}[hbtp]
+  \caption{各予測変数は、将来の実質GDP成長率の情報を有しているか}
+  {PanelB: 法人企業統計調査おける予測変数と予測対象の関係}
+  \label{tb:houzin agg1}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lccccc} \hline
+VARIABLES &  &  & $GDP_{t＋1}$ &  &  \\ \hline
+ & (1) & (2) & (3) & (4)  \\ \hline
+$\Delta RNOA_{t,mof}$ & 0.0161 &  &  &   \\
+ t-statistic& (1.322) &  &  &   \\
+$\Delta ATO_{t,mof}$ &  & 0.108** &  &  0.0787*  \\
+ t-statistic &  & (2.439) &  & (1.891) &  \\
+$\Delta PM_{t,mof}$ &  &  & 0.0136 &  &  \\
+ t-statistic &  &  & (1.151) &  &  \\
+$\Delta OM_{t,mof}$ &  &  &  & 0.0786**  \\
+ t-statistic &  &  &  & (2.004)  \\
+$\Delta DEP_{t,mof}$ &  &  &  & 0.000212 \\
+ t-statistic &  &  &  & (0.00873)  \\
+α & 0.00182 & 0.00243** & 0.00189 & 0.00182*  \\
+ t-statistic & (1.386) & (2.247) & (1.367) & (1.754)  \\
+N & 67 & 67 & 67 & 67 \\
+ Adj $R^2$ & 0.0512 & 0.0887 & 0.0285 & 0.2387  \\ \hline
+\multicolumn{6}{l}{}
+\end{tabular}
+\end{table}
+
+\begin{table}[hbtp]
+  \caption{各予測変数は、将来の実質GDP成長率の情報を有しているか}
+  {PanelB2: 法人企業統計調査における予測変数と予測対象の関係(売上高を除く)}
+  \label{tb:houzin agg2}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lccccc} \hline
+VARIABLES &  &  & $GDP_{t＋1}$ &  &  \\ \hline
+ & (1) & (2) & (3) & (4)  \\ \hline
+$\Delta RNOA_{t,mof}$ & 0.0608** &  &  &   \\
+ t-statistic & (2.244) &  &  &   \\
+$\Delta NOA_{t,mof}$ &  & -0.00867 &  & -0.0519 \\
+ t-statistic &  & (-0.152) &  & (-0.994) &  \\
+$\Delta OP_{t,mof}$ &  &  & 0.0162 &  &  \\
+ t-statistic &  &  & (1.338) &  &  \\
+$\Delta OPBE_{t,mof}$ &  &  &  & 0.0824***  \\
+ t-statistic &  &  &  & (2.681) \\
+$\Delta DEP2_{t,mof}$ &  &  &  & 0.000393 \\
+ t-statistic &  &  &  & (0.0153)   \\
+α & 0.00127 & 0.00225 & 0.00174 & 0.00154 \\
+ t-statistic & (0.962) & (1.550) & (1.283) & (1.424) \\
+N & 67 & 67 & 67 & 67 \\
+ Adj $R^2$ & 0.1492 & -0.0151 & 0.0533 & 0.1908 \\ \hline
+\multicolumn{6}{l}{}
+\end{tabular}
+\end{table}
+
+\ref{tb:TOPIX100 agg1}と\ref{tb:TOPIX100 agg2}では、TOPIX100における集約レベルのRNOA及びその構成要素の会計情報を(\ref{eq:zhohou})式で分析を行った結果を示している。$\Delta ATO_{t,agg}$を除いたほぼ全ての予測変数において有意な結果とはならなかった。一方、定数項は全ての予測変数にて5\%水準または10\%水準で有意に正の値をとっている。よってTOPIX100における集約レベルのRNOA及びその構成要素の会計情報では、将来の実質GDP成長率の情報を確認することはできなかった。
 
 
-次に法人企業統計調査の集約レベルの会計情報を(3)式で回帰を行うと、$\Delta RNOA_{t,mof}$、$\Delta PM_{t,mof}$、$\Delta OM_{t,mof}$において係数が有意に正をとる結果となった。同様に売上高を除いた$\Delta RNOA2_{t,mof}$、$\Delta OP_BE_{t,mof}$、$\Delta OP_AF_{t,mof}$においても有意な結果となっている。一方で$\Delta DEP_{t,mof}$は、TOPIX100の結果と同様で符号が負となり、さらに法人企業統計調査では、負の符号で有意な結果となっている。$\Delta DEP_{t,mof}$は、法人企業統計調査の情報が含まれており、先行研究のように減価償却費と同様に固定資産を償却費したものである固定資本減耗が含まれている実質GDPを予測するように思われる。
+次に法人企業統計調査の集約レベルの会計情報を(\ref{eq:zhohou})式で回帰を行うと、$\Delta ATO_{t,mof}$、$\Delta OM_{t,mof}$において係数が有意に正をとる結果となった。同様に売上高を除いた分析結果では、$\Delta RNOA2_{t,mof}$、$\Delta OPBE_{t,mof}$において有意な結果となっている。売上高を除いた変数の場合、t値やp値が先行研究の変数と比較すると改善しており、より有意な結果となっている。したがって集約レベルの利益の変数の方が、売上高で利益を除した売上高利益率を用いた変数よりも将来の実質GDP成長率増分的な情報を含んでいることを示唆している。
 
 
-ただし4節にて述べたように減価償却費と固定資本減耗は概念が異なり、値は大きく異なる。TOPIX100においても負の符号となったが、日本のデータの場合、先行研究と異なり、集約レベルの減価償却費はGDPと異なる情報を有しているのかもしれない。
-
-
-さらに売上高を除いた変数の場合、t値やp値が先行研究の変数と比較すると改善しており、より有意な結果となっている。したがって売上高で利益を控除する場合よりも増分的な情報を含んでいることを示唆している。これは実質GDP成長率の1次速報値・2次速報値においてほぼ同様の結果となっている。
-
-
-以上の結果から、TOPIX100を構成する企業では有意な結果とならず、仮説1の集約レベルのRNOA及びその構成要素が将来の実質GDP成長率の情報を有していることは検証できなかった。一方、法人企業統計調査の場合、集約レベルのRNOA及びその構成要素は、$\Delta RNOA_{t,mof}$、$\Delta PM_{t,mof}$、$\Delta OM_{t,mof}$、$\Delta RNOA2_{t,mof}$、$\Delta OP_BE_{t,mof}$、$\Delta OP_AF_{t,mof}$において将来の実質GDP成長率の情報を有し、仮説1を支持する結果となっている。
-
+以上の結果から、TOPIX100における集約レベルのRNOA及びその構成要素の会計情報では有意な結果とならず、仮説1のは検証できなかった。一方、法人企業統計調査の場合、集約レベルのRNOA及びその構成要素は、$\Delta RNOA2_{t,mof}$、$\Delta OPBE_{t,mof}$において将来の実質GDP成長率の情報を有し、仮説1を支持する結果となっている。また法人企業統計調査の分析において、売上高利益率を用いた変数よりも集約レベルの利益の変数が将来の実質GDP成長率の情報を有している可能性を示唆する結果が確認された。しかしながら$\Delta NOA_{t,agg}$、$\Delta NOA_{t,mof}$の変数では有意な結果は得られなかった。これは\ref{why}でも述べたようにGDPを構成するSNAと企業会計における設備投資の計上範囲の違いが考えられる。
 
 \begin{flushleft}
-\textgt{仮説2 : 集約レベルのRNOA及びその構成要素を活用すれば、実質GDP成長率の将来予測が可能である。}
+\textgt{仮説2 : 集約レベルのRNOA及びその構成要素は、実質GDP成長率の将来予測に有用である。}
 \end{flushleft}
 
+\begin{table}[hbtp]
+  \caption{各予測変数は、実質GDP成長率の将来予測に有用か}
+  {PanelA: TOPIX100における予測変数の有用性}
+  \label{tb:TOPIX100 agg1 yosoku}
+  \flushleft
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lc} \hline
+VARIABLES & $GDP_{t＋1}$   \\ \hline
+ & (1)   \\ \hline
+$\Delta ATO_{t,agg}$ & 0.00382 \\
+ t-statistic& (1.183) \\
+$\Delta OM_{t,agg}$ & 0.0168 \\
+ t-statistic& (0.630) \\
+$\Delta DEP_{t,agg}$ & -0.00396 \\
+t-statistic & (-0.533) \\
+$GDP_{t}$ & -0.0604 \\
+t-statistic & (-0.312) \\
+α & 0.00455** \\
+t-statistic & (2.221) \\
+N & 31 \\
+Adj $R^2$ & . \\ \hline 
+\multicolumn{2}{l}{}
+\end{tabular}
+\end{table}
 
-(4)式で分析を行った結果、TOPIX100における集約レベルのRNOA及びその構成要素の会計情報において、先行研究の結果と異なり全ての変数において仮説1と同様に有意な結果とならなかった。つまりTOPIX100を構成する企業の集約レベルの会計情報では、将来の実質GDP成長率を予測するほどの情報が十分に含まれていない可能性がある。
+\begin{table}[hbtp]
+  \caption{各予測変数は、実質GDP成長率の将来予測に有用か}
+  {PanelA: TOPIX100における予測変数の有用性}
+  \label{tb:TOPIX100 agg2 yosoku}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lc} \hline
+VARIABLES & $GDP_{t＋1}$   \\ \hline
+ & (1)   \\ \hline
+$\Delta ATO_{t,agg}$ & 0.00382 \\
+ t-statistic& (1.183) \\
+$\Delta OM_{t,agg}$ & 0.0168 \\
+ t-statistic& (0.630) \\
+$\Delta DEP_{t,agg}$ & -0.00396 \\
+t-statistic & (-0.533) \\
+$GDP_{t}$ & -0.0604 \\
+t-statistic & (-0.312) \\
+α & 0.00455** \\
+t-statistic & (2.221) \\
+N & 31 \\
+Adj $R^2$ & . \\ \hline 
+\multicolumn{2}{l}{}
+\end{tabular}
+\end{table}
+
+\begin{table}[hbtp]
+  \caption{各予測変数は、実質GDP成長率の将来予測に有用か}
+  {PanelB: 法人企業統計調査における予測変数の有用性}
+  \label{tb:houzin agg1 yosoku}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lc} \hline
+VARIABLES & $GDP_{t＋1}$   \\ \hline
+ & (1)   \\ \hline
+$\Delta ATO_{t,mof}$ & 0.124*** \\
+ t-statistic& (3.467) \\
+$\Delta OM_{t,mof}$ & 0.116** \\
+ t-statistic& (2.165) \\
+$\Delta DEP_{t,mof}$ & -0.00833 \\
+t-statistic & (-0.281) \\
+$GDP_{t}$ & -0.367 \\
+t-statistic & (-1.546) \\
+α & 0.00242** \\
+t-statistic & (2.378) \\
+N & 67 \\
+Adj $R^2$ & 0.2387\\ \hline 
+\multicolumn{2}{l}{}
+\end{tabular}
+\end{table}
+
+\begin{table}[hbtp]
+  \caption{各予測変数は、実質GDP成長率の将来予測に有用か}
+  {PanelB2: 法人企業統計調査における予測変数の有用性}
+  \label{tb:TOPIX100 agg1 macro}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lc} \hline
+VARIABLES & $GDP_{t＋1}$  \\ \hline
+ & (1)   \\ \hline
+$\Delta NOA_{t,mof}$ & -0.0905 \\
+ t-statistic& (-1.420) \\
+$\Delta OPBE_{t,mof}$ & 0.127*** \\
+ t-statistic& (2.831) \\
+$\Delta DEP2_{t,mof}$ &  -0.0136 \\
+t-statistic & (-0.506) \\
+$GDP_{t}$ & -0.373 \\
+t-statistic & (-1.638) \\
+α & 0.00205* \\
+t-statistic & (1.925) \\
+N & 67 \\
+Adj $R^2$ & 0.2534 \\ \hline 
+\multicolumn{2}{l}{}
+\end{tabular}
+\end{table}
+
+(\ref{eq:yosoku})式で分析を行った結果、全ての予測変数において有意な結果とならず、定数項の値は予測対象と正に有意な関係となっている。つまりTOPIX100を構成する企業の集約レベルの会計情報では、仮説1の結果も示唆するように将来の実質GDP成長率を予測するほどの情報が十分に含まれていない可能性がある。
 
 
-一方で法人企業統計調査の集約レベルの会計情報の場合、$\Delta PM_{t,mof}$、$\Delta OM_{t,mof}$、さらに売上高を除いた$\Delta OP_BE_{t,mof}$、$\Delta OP_AF_{t,mof}$において1次速報値と2次速報値共に対して、有意に正の関係が観察されている。よって法人企業統計調査の集約レベルの会計情報には同時期の実質GDP成長率に含まれていない増分的な情報が含まれていることを示唆している。これは仮説2を支持する結果となっている
+一方で法人企業統計調査の集約レベルの会計情報の場合、$\Delta ATO_{t,mof}$、$\Delta OM_{t,mof}$、さらに$\Delta OM_{t,mof}$の売上高を除いた$\Delta OPBE_{t,mof}$において、予測対象と有意に正の関係が観察されている。よって法人企業統計調査の集約レベルの会計情報には同時期の実質GDP成長率に含まれていない増分的な情報が含まれていることを示唆し、仮説2を支持する結果となっている。
 
-
-さらに仮説2に加えて、集約レベルの法人企業統計調査における会計情報を用いることで、法人企業統計調査の会計情報が含まれていない将来の実質GDP成長率の1次速報値を予測できる可能性を示している。
 
 
 以上の結果からTOPIX100を構成する企業では有意な結果とならず、仮説2の集約レベルのRNOA及びその構成要素を活用すれば、実質GDP成長率の将来予測が可能であることは検証できなかった。しかし仮説1の結果と同様にTOPIX100より多くの情報を集約させた法人企業統計の集約レベルのRNOA及びその構成要素は、$\Delta RNOA_{t,mof}$、$\Delta PM_{t,mof}$、$\Delta OM_{t,mof}$、$\Delta RNOA2_{t,mof}$、$\Delta OP_BE_{t,mof}$、$\Delta OP_AF_{t,mof}$において将来の実質GDP成長率の情報を有し、仮説2を支持する結果となっている。
@@ -664,6 +838,101 @@ $GDP_{t＋1}$を被説明変数、$\Delta RNOA_{t,agg}$、$\Delta ATO_{t,agg}$�
 \textgt{仮説3 : 集約レベルのRNOA及びその構成要素を活用すれば、マクロアナリストの実質GDP成長率の将来予測に貢献することが可能である。}
 \end{flushleft}
 
+\begin{table}[hbtp]
+  \caption{各予測変数は、マクロアナリストの実質GDP成長率の将来予測に貢献するか}
+  {PanelA: TOPIX100における予測変数の情報がマクロアナリストの予測修正に含まれているか}
+  \label{TOPIX100 agg1 kouken1}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lc} \hline
+VARIABLES & $F_t[GDP_{t＋1}]$ - $F_{t-1}[GDP_{t＋1}]$   \\ \hline
+ & (1)   \\ \hline
+$\Delta ATO_{t,agg}$ & 0.00674 \\
+ t-statistic& (1.075) \\
+$\Delta OM_{t,agg}$ & 0.0607 \\
+ t-statistic& (1.215) \\
+$\Delta DEP_{t,agg}$ & -0.0161 \\
+t-statistic & (-0.855)  \\
+α & 0.000393 \\
+t-statistic & (0.187) \\
+N & 26 \\
+Adj $R^2$ & -0.0731 \\ \hline 
+\multicolumn{2}{l}{}
+\end{tabular}
+\end{table}
+
+\begin{table}[hbtp]
+  \caption{各予測変数は、マクロアナリストの実質GDP成長率の将来予測に貢献するか}
+  {PanelA: TOPIX100における予測変数の情報はマクロアナリストの予測誤差を修正しているか}
+  \label{TOPIX100 agg1 kouken2}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lc} \hline
+VARIABLES & $GDP_{t＋1} - F_t[GDP_{t＋1}]$   \\ \hline
+ & (1)   \\ \hline
+$\Delta ATO_{t,agg}$ & 0.0242 \\
+ t-statistic & (1.260) \\
+$\Delta OM_{t,agg}$ & 0.242* \\
+ t-statistic& (2.056) \\
+$\Delta DEP_{t,agg}$ & -0.0715 \\
+t-statistic & (-1.367) \\
+α &  0.00482 \\
+t-statistic & (0.432) \\
+N & 26 \\
+Adj $R^2$ & -0.0398 \\ \hline 
+\multicolumn{2}{l}{}
+\end{tabular}
+\end{table}
+
+\begin{table}[hbtp]
+  \caption{各予測変数は、マクロアナリストの実質GDP成長率の将来予測に貢献するか}
+  {PanelB: 法人企業統計調査における予測変数の情報がマクロアナリストの予測修正に含まれているか}
+  \label{TOPIX100 agg2 kouken1}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lc} \hline
+VARIABLES & $F_t[GDP_{t＋1}]$ - $F_{t-1}[GDP_{t＋1}]$   \\ \hline
+ & (1)   \\ \hline
+$\Delta ATO_{t,mof}$ & 0.00674 \\
+ t-statistic& (1.075) \\
+$\Delta OM_{t,mof}$ & 0.0607 \\
+ t-statistic& (1.215) \\
+$\Delta DEP_{t,mof}$ & -0.0161 \\
+t-statistic & (-0.855)  \\
+α & 0.000393 \\
+t-statistic & (0.187) \\
+N & 46 \\
+Adj $R^2$ & -0.0731 \\ \hline 
+\multicolumn{2}{l}{}
+\end{tabular}
+\end{table}
+
+\begin{table}[hbtp]
+  \caption{各予測変数は、マクロアナリストの実質GDP成長率の将来予測に貢献するか}
+  {PanelB: 法人企業統計調査予測変数の情報はマクロアナリストの予測誤差を修正しているか}
+  \label{houzin agg2 kouken2}
+  \centering
+\setlength{\pdfpagewidth}{8.5in} \setlength{\pdfpageheight}{11in}
+\small
+\begin{tabular}{lc} \hline
+VARIABLES & $GDP_{t＋1} - F_t[GDP_{t＋1}]$   \\ \hline
+ & (1)   \\ \hline
+$\Delta ATO_{t,mof}$ & 0.148 \\
+ t-statistic & (0.529) \\
+$\Delta OM_{t,mof}$ & 0.144 \\
+ t-statistic& (0.637) \\
+$\Delta DEP_{t,mof}$ & 0.168 \\
+t-statistic & (0.862) \\
+α &  -0.00546 \\
+t-statistic & (-0.828) \\
+N & 46 \\
+Adj $R^2$ & -0.046 \\ \hline 
+\multicolumn{2}{l}{}
+\end{tabular}
+\end{table}
 
 (5)式で分析を行った結果、TOPIX100における集約レベルのRNOA及びその構成要素の会計情報において全ての変数で有意ではない結果となった。また(6)式においても全ての変数で有意な関係は確認できなかった。
 

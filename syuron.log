@@ -1,4 +1,4 @@
-This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  21 NOV 2017 23:37
+This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  23 NOV 2017 17:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -173,6 +173,9 @@ Package: booktabs 2016/04/27 v1.618033 publication quality tables
 
 LaTeX Warning: Label `review' multiply defined.
 
+
+LaTeX Warning: Label `eq:zhohou' multiply defined.
+
 )
 \openout1 = `syuron.aux'.
 
@@ -265,7 +268,7 @@ Missing character: There is no ^^a0 in font pplr7t!
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a1 in font pplr7t!
- [12] [13] [14] [15] [16] [17]
+ [12] [13] [14] [15] [16] [17] [18]
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a0 in font pplr7t!
@@ -275,7 +278,7 @@ Missing character: There is no ^^a1 in font pplr7t!
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a2 in font pplr7t!
- [18] [19]
+ [19]
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
 (Font)              scaled to size 8.64899pt on input line 500.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
@@ -283,13 +286,24 @@ LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 6.72699pt on input line 504.
  [20] [21] [22]
-Overfull \hbox (32.09715pt too wide) in paragraph at lines 601--627
- [][][] 
- []
+LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <10> not available
+(Font)              Font shape `JT1/gt/m/n' tried instead on input line 711.
+LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
+(Font)              scaled to size 9.60999pt on input line 711.
+LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <10> not available
+(Font)              Font shape `JY1/gt/m/n' tried instead on input line 711.
+LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
+(Font)              scaled to size 9.60999pt on input line 711.
+LaTeX Font Info:    Font shape `OT1/ppl/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ppl/b/n' tried instead on input line 711.
 
-[23] [24] [25] [26] [27]
+
+LaTeX Warning: Reference `tb:TOPIX100 agg2' on page 23 undefined on input line 
+711.
+
+[23] [24] [25] [26] [27] [28] [29] [30] [31]
 File: GDP.png Graphic file (type bmp)
- <GDP.png> [28] (./syuron.bbl
+ <GDP.png> [32] (./syuron.bbl
 LaTeX Font Info:    Font shape `JT1/mc/m/it' in size <10> not available
 (Font)              Font shape `JT1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
@@ -298,19 +312,22 @@ LaTeX Font Info:    Font shape `JY1/mc/m/it' in size <10> not available
 (Font)              Font shape `JY1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 9.60999pt on input line 26.
- [29] [30]) [31]
-(./syuron.aux)
+
+[33] [34]) [35] (./syuron.aux)
+
+LaTeX Warning: There were undefined references.
+
 
 LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 2212 strings out of 493683
- 26933 string characters out of 6152642
- 94171 words of memory out of 5000000
- 5767 multiletter control sequences out of 15000+600000
- 26384 words of font info for 96 fonts, out of 8000000 for 9000
+ 2241 strings out of 493683
+ 27430 string characters out of 6152642
+ 106330 words of memory out of 5000000
+ 5795 multiletter control sequences out of 15000+600000
+ 26764 words of font info for 97 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
  27i,9n,24p,965b,346s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on syuron.dvi (31 pages, 140588 bytes).
+Output written on syuron.dvi (35 pages, 149324 bytes).
