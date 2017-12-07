@@ -14,75 +14,71 @@ Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
 Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
 Database file #1: bunken.bib
-I was expecting a `,' or a `}'---line 58 of file bunken.bib
+I was expecting a `,' or a `}'---line 68 of file bunken.bib
+ : 
+ : @article{河越 正明,
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+I was expecting a `,' or a `}'---line 68 of file bunken.bib
  : @article{河越 
  :               正明,
+I'm skipping whatever remains of this entry
+I was expecting a `,' or a `}'---line 86 of file bunken.bib
+ : 
+ : publisher={内閣府経済社会総合研究所}
+(Error may have been on previous line)
 I'm skipping whatever remains of this entry
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 12000 items from 9000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
-Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
-while executing---line 4872 of file jecon.bst
-Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
-while executing---line 4876 of file jecon.bst
-Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
-while executing---line 4880 of file jecon.bst
-Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
-while executing---line 4884 of file jecon.bst
-Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
-while executing---line 4953 of file jecon.bst
-Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
-while executing---line 5000 of file jecon.bst
 Warning--there is no volume, number, and pages in Bonsall2013
 Warning--there is no volume, number, and pages in Dichev2013
 Warning--there is no volume, number, and pages in Muramiya2016
 Warning--there is no volume, number, and pages in Nallareddy2014
 Warning--there is no volume, number, and pages in Ogneva2013
-Name 1 in "Ball. Ray, and Brown, Philip" has a comma at the end for entry Ball1968
-while executing---line 5088 of file jecon.bst
 Warning--there is no volume, number, and pages in Shivakumar2014
 Warning--there's a number but no volume in Kawagoe2008
 Warning--there is no volume, number, and pages in 藤原2016
-You've used 38 entries,
+You've used 39 entries,
             9741 wiz_defined-function locations,
-            2032 strings with 18377 characters,
-and the built_in function-call counts, 60854 in all, are:
-= -- 9836
-> -- 1360
-< -- 95
-+ -- 481
-- -- 440
-* -- 2524
-:= -- 7659
+            2037 strings with 18472 characters,
+and the built_in function-call counts, 62310 in all, are:
+= -- 10069
+> -- 1383
+< -- 97
++ -- 489
+- -- 447
+* -- 2580
+:= -- 7867
 add.period$ -- 24
-call.type$ -- 38
-change.case$ -- 264
-chr.to.int$ -- 37
-cite$ -- 46
-duplicate$ -- 1703
-empty$ -- 3426
-format.name$ -- 639
-if$ -- 16823
+call.type$ -- 39
+change.case$ -- 270
+chr.to.int$ -- 38
+cite$ -- 47
+duplicate$ -- 1742
+empty$ -- 3506
+format.name$ -- 656
+if$ -- 17214
 int.to.chr$ -- 1
 int.to.str$ -- 0
 missing$ -- 0
-newline$ -- 138
-num.names$ -- 308
-pop$ -- 855
+newline$ -- 141
+num.names$ -- 317
+pop$ -- 880
 preamble$ -- 1
-purify$ -- 353
+purify$ -- 364
 quote$ -- 0
-skip$ -- 5460
+skip$ -- 5590
 stack$ -- 0
-substring$ -- 5014
-swap$ -- 209
-text.length$ -- 121
-text.prefix$ -- 89
+substring$ -- 5131
+swap$ -- 213
+text.length$ -- 127
+text.prefix$ -- 94
 top$ -- 0
-type$ -- 441
+type$ -- 453
 warning$ -- 8
-while$ -- 316
+while$ -- 326
 width$ -- 0
-write$ -- 599
-is.kanji.str$ -- 1546
-(There were 8 error messages)
+write$ -- 614
+is.kanji.str$ -- 1582
+(There were 3 error messages)
