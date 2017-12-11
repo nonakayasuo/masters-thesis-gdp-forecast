@@ -1,4 +1,4 @@
-This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  7 DEC 2017 20:01
+This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  8 DEC 2017 18:01
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -408,62 +408,111 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 [21] [22] [23] [24]
-LaTeX Font Info:    Try loading font information for OMS+ppl on input line 660.
+LaTeX Font Info:    Try loading font information for OMS+ppl on input line 663.
 
  (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omsppl.fd
 File: omsppl.fd 
 )
 LaTeX Font Info:    Font shape `OMS/ppl/m/n' in size <7.6> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 660.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 663.
 LaTeX Font Info:    Font shape `OMS/ppl/m/n' in size <6> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 661.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 664.
 
 
-Package caption Warning: \label without proper reference on input line 690.
+LaTeX Warning: Reference `eq:zhohou' on page 25 undefined on input line 789.
+
+
+Package caption Warning: \label without proper reference on input line 761.
 See the caption package documentation for explanation.
 
 
-LaTeX Warning: Reference `tb:TOPIX100 agg2' on page 25 undefined on input line 
-776.
+LaTeX Warning: Reference `tb:houzin agg2' on page 25 undefined on input line 78
+9.
 
 [25] [26]
 
-LaTeX Warning: Reference `eq:zhohou' on page 27 undefined on input line 779.
-
-
-Package caption Warning: \label without proper reference on input line 795.
+Package caption Warning: \label without proper reference on input line 806.
 See the caption package documentation for explanation.
 
 
 LaTeX Warning: Reference `tb:TOPIX100 agg1 yosoku' on page 27 undefined on inpu
-t line 899.
+t line 907.
 
 
-Package caption Warning: \label without proper reference on input line 821.
+Package caption Warning: \label without proper reference on input line 831.
 See the caption package documentation for explanation.
 
 
 LaTeX Warning: Reference `tb:TOPIX100 agg2 yosoku' on page 27 undefined on inpu
-t line 899.
+t line 907.
+
+
+Package caption Warning: \label without proper reference on input line 859.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `tb:houzin agg1 yosoku' on page 27 undefined on input 
+line 910.
+
+
+Package caption Warning: \label without proper reference on input line 884.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `tb:houzin agg2 yosoku' on page 27 undefined on input 
+line 910.
 
 [27]
 
-Package caption Warning: \label without proper reference on input line 849.
+Package caption Warning: \label without proper reference on input line 960.
 See the caption package documentation for explanation.
 
 
-LaTeX Warning: Reference `tb:houzin agg1 yosoku' on page 28 undefined on input 
-line 902.
+LaTeX Warning: Reference `tb:TOPIX100 agg2 kouken1' on page 28 undefined on inp
+ut line 1158.
 
 
-Package caption Warning: \label without proper reference on input line 875.
+Package caption Warning: \label without proper reference on input line 989.
 See the caption package documentation for explanation.
 
 
-LaTeX Warning: Reference `tb:houzin agg2 yosoku' on page 28 undefined on input 
-line 902.
+LaTeX Warning: Reference `tb:houzin agg1 kouken1' on page 28 undefined on input
+ line 1158.
 
-[28] [29] [30] [31] [32] [33] [34] [35] (./syuron.bbl
+
+Package caption Warning: \label without proper reference on input line 1018.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `tb:houzin agg2 kouken1' on page 28 undefined on input
+ line 1158.
+
+[28] [29]
+
+Package caption Warning: \label without proper reference on input line 1078.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `tb:TOPIX100 agg2 kouken2' on page 30 undefined on inp
+ut line 1161.
+
+
+Package caption Warning: \label without proper reference on input line 1107.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `tb:houzin agg1 kouken2' on page 30 undefined on input
+ line 1161.
+
+
+Package caption Warning: \label without proper reference on input line 1136.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `tb:houzin agg2 kouken2' on page 30 undefined on input
+ line 1161.
+
+[30] [31] [32] [33] [34] [35] [36] [37] (./syuron.bbl
 LaTeX Font Info:    Font shape `JT1/mc/m/it' in size <10> not available
 (Font)              Font shape `JT1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
@@ -472,22 +521,19 @@ LaTeX Font Info:    Font shape `JY1/mc/m/it' in size <10> not available
 (Font)              Font shape `JY1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 9.60999pt on input line 26.
- [36] [37]) [38]
+ [38] [39]) [40]
 (./syuron.aux)
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
  ) 
 Here is how much of TeX's memory you used:
  3451 strings out of 493683
- 48913 string characters out of 6152642
- 139609 words of memory out of 5000000
+ 48905 string characters out of 6152642
+ 152609 words of memory out of 5000000
  6992 multiletter control sequences out of 15000+600000
  27275 words of font info for 99 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 42i,11n,40p,1121b,492s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 42i,11n,40p,1121b,503s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on syuron.dvi (38 pages, 171608 bytes).
+Output written on syuron.dvi (40 pages, 177044 bytes).
