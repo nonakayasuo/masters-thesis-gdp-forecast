@@ -14,16 +14,16 @@ Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
 Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
 Database file #1: bunken.bib
-I was expecting a `,' or a `}'---line 68 of file bunken.bib
+I was expecting a `,' or a `}'---line 78 of file bunken.bib
  : 
  : @article{河越 正明,
 (Error may have been on previous line)
 I'm skipping whatever remains of this entry
-I was expecting a `,' or a `}'---line 68 of file bunken.bib
+I was expecting a `,' or a `}'---line 78 of file bunken.bib
  : @article{河越 
  :               正明,
 I'm skipping whatever remains of this entry
-I was expecting a `,' or a `}'---line 86 of file bunken.bib
+I was expecting a `,' or a `}'---line 96 of file bunken.bib
  : 
  : publisher={内閣府経済社会総合研究所}
 (Error may have been on previous line)
@@ -39,46 +39,46 @@ Warning--there is no volume, number, and pages in Ogneva2013
 Warning--there is no volume, number, and pages in Shivakumar2014
 Warning--there's a number but no volume in Kawagoe2008
 Warning--there is no volume, number, and pages in 藤原2016
-You've used 39 entries,
+You've used 40 entries,
             9741 wiz_defined-function locations,
-            2037 strings with 18472 characters,
-and the built_in function-call counts, 62310 in all, are:
-= -- 10069
-> -- 1383
-< -- 97
-+ -- 489
-- -- 447
-* -- 2580
-:= -- 7867
-add.period$ -- 24
-call.type$ -- 39
-change.case$ -- 270
-chr.to.int$ -- 38
-cite$ -- 47
-duplicate$ -- 1742
-empty$ -- 3506
-format.name$ -- 656
-if$ -- 17214
+            2043 strings with 18643 characters,
+and the built_in function-call counts, 64091 in all, are:
+= -- 10355
+> -- 1428
+< -- 100
++ -- 505
+- -- 462
+* -- 2660
+:= -- 8067
+add.period$ -- 25
+call.type$ -- 40
+change.case$ -- 277
+chr.to.int$ -- 39
+cite$ -- 48
+duplicate$ -- 1794
+empty$ -- 3611
+format.name$ -- 673
+if$ -- 17721
 int.to.chr$ -- 1
 int.to.str$ -- 0
 missing$ -- 0
-newline$ -- 141
-num.names$ -- 317
-pop$ -- 880
+newline$ -- 144
+num.names$ -- 324
+pop$ -- 899
 preamble$ -- 1
-purify$ -- 364
+purify$ -- 371
 quote$ -- 0
-skip$ -- 5590
+skip$ -- 5743
 stack$ -- 0
-substring$ -- 5131
-swap$ -- 213
-text.length$ -- 127
+substring$ -- 5289
+swap$ -- 224
+text.length$ -- 128
 text.prefix$ -- 94
 top$ -- 0
-type$ -- 453
+type$ -- 465
 warning$ -- 8
-while$ -- 326
+while$ -- 334
 width$ -- 0
-write$ -- 614
-is.kanji.str$ -- 1582
+write$ -- 629
+is.kanji.str$ -- 1632
 (There were 3 error messages)

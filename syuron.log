@@ -1,4 +1,4 @@
-This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  8 DEC 2017 18:01
+This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  13 DEC 2017 14:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -214,25 +214,25 @@ Package caption Info: wrapfig package is loaded.
 ) (./syuron.aux)
 \openout1 = `syuron.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 12.
-LaTeX Font Info:    ... okay on input line 12.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 12.
-LaTeX Font Info:    ... okay on input line 12.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 12.
-LaTeX Font Info:    ... okay on input line 12.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 12.
-LaTeX Font Info:    ... okay on input line 12.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 12.
-LaTeX Font Info:    ... okay on input line 12.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 12.
-LaTeX Font Info:    ... okay on input line 12.
-LaTeX Font Info:    Checking defaults for JY1/mc/m/n on input line 12.
-LaTeX Font Info:    ... okay on input line 12.
-LaTeX Font Info:    Checking defaults for JT1/mc/m/n on input line 12.
-LaTeX Font Info:    ... okay on input line 12.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for JY1/mc/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for JT1/mc/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
  (I search kanjifont definition file: . . )
 (I search font definition file: . . . . . . . )
-LaTeX Font Info:    Try loading font information for OT1+ppl on input line 12.
+LaTeX Font Info:    Try loading font information for OT1+ppl on input line 18.
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/ot1ppl.fd
 File: ot1ppl.fd 2001/06/04 font definitions for OT1/ppl.
@@ -240,142 +240,155 @@ File: ot1ppl.fd 2001/06/04 font definitions for OT1/ppl.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 13.83836pt on input line 13.
+(Font)              scaled to size 16.60605pt on input line 19.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 13.83836pt on input line 13.
-LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 13.83836pt on input line 13.
-LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 13.83836pt on input line 13.
- [1
-
-] [2]
+(Font)              scaled to size 16.60605pt on input line 19.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 63.
+(Font)              scaled to size 11.53198pt on input line 19.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 63.
-LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 63.
-LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 63.
- [3]
-LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 91.
-LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 91.
- [4]
-[5] [6]
-LaTeX Font Info:    Try loading font information for OML+zplm on input line 129
-.
- (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omlzplm.fd
+(Font)              scaled to size 11.53198pt on input line 19.
+LaTeX Font Info:    Try loading font information for OML+zplm on input line 19.
+
+
+(c:/texlive/2016/texmf-dist/tex/latex/psnfss/omlzplm.fd
 File: omlzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OML/zplm.
 )
-LaTeX Font Info:    Try loading font information for OMS+zplm on input line 129
-.
+LaTeX Font Info:    Try loading font information for OMS+zplm on input line 19.
+
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omszplm.fd
 File: omszplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMS/zplm.
 )
-LaTeX Font Info:    Try loading font information for OMX+zplm on input line 129
-.
+LaTeX Font Info:    Try loading font information for OMX+zplm on input line 19.
+
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omxzplm.fd
 File: omxzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMX/zplm.
 )
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 7.30359pt on input line 129.
+(Font)              scaled to size 8.64899pt on input line 19.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 5.76599pt on input line 129.
-LaTeX Font Info:    Try loading font information for OT1+zplm on input line 129
-.
+(Font)              scaled to size 6.72699pt on input line 19.
+LaTeX Font Info:    Try loading font information for OT1+zplm on input line 19.
+
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/ot1zplm.fd
 File: ot1zplm.fd 2002/09/08 Fontinst v1.914 font definitions for OT1/zplm.
-)
-LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 7.30359pt on input line 129.
-LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 4.805pt on input line 129.
-LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 5.76599pt on input line 129.
- [7] [8]
-LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <10> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 165.
+) [1
+
+]
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 165.
-LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <10> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 165.
+(Font)              scaled to size 9.60999pt on input line 23.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 165.
+(Font)              scaled to size 9.60999pt on input line 23.
+LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
+(Font)              scaled to size 13.83836pt on input line 23.
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 13.83836pt on input line 23.
+LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
+(Font)              scaled to size 13.83836pt on input line 23.
+LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
+(Font)              scaled to size 13.83836pt on input line 23.
+ (./syuron.toc
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 7.30359pt on input line 3.
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 5.76599pt on input line 3.
+)
+\tf@toc=\write3
+\openout3 = `syuron.toc'.
+
+
+[1] [2] [3]
+LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
+(Font)              scaled to size 11.53198pt on input line 77.
+LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
+(Font)              scaled to size 11.53198pt on input line 77.
+ [4] [5] [6] [7]
+LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
+(Font)              scaled to size 7.30359pt on input line 143.
+LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
+(Font)              scaled to size 4.805pt on input line 143.
+LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
+(Font)              scaled to size 5.76599pt on input line 143.
+ [8] [9]
+LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <10> not available
+(Font)              Font shape `JT1/gt/m/n' tried instead on input line 179.
+LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
+(Font)              scaled to size 9.60999pt on input line 179.
+LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <10> not available
+(Font)              Font shape `JY1/gt/m/n' tried instead on input line 179.
+LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
+(Font)              scaled to size 9.60999pt on input line 179.
 LaTeX Font Info:    Font shape `OT1/ppl/bx/n' in size <10> not available
-(Font)              Font shape `OT1/ppl/b/n' tried instead on input line 165.
+(Font)              Font shape `OT1/ppl/b/n' tried instead on input line 179.
 
 
-LaTeX Warning: Reference `kokunai' on page 9 undefined on input line 165.
+LaTeX Warning: Reference `kokunai' on page 10 undefined on input line 179.
 
 
-LaTeX Warning: Reference `kokuminkasyobun' on page 9 undefined on input line 16
-5.
+LaTeX Warning: Reference `kokuminkasyobun' on page 10 undefined on input line 1
+79.
 
 
-LaTeX Warning: Reference `sihon' on page 9 undefined on input line 165.
+LaTeX Warning: Reference `sihon' on page 10 undefined on input line 179.
 
 
-LaTeX Warning: Reference `kaigai' on page 9 undefined on input line 165.
-
-[9]
-
-LaTeX Warning: Reference `syotoku' on page 10 undefined on input line 186.
-
-
-LaTeX Warning: Reference `daiichizi' on page 10 undefined on input line 189.
-
-
-LaTeX Warning: Reference `dainizi' on page 10 undefined on input line 192.
-
-
-LaTeX Warning: Reference `genbutsu' on page 10 undefined on input line 195.
+LaTeX Warning: Reference `kaigai' on page 10 undefined on input line 179.
 
 [10]
 
-LaTeX Warning: Reference `kasyobun' on page 11 undefined on input line 198.
+LaTeX Warning: Reference `syotoku' on page 11 undefined on input line 200.
 
 
-LaTeX Warning: Reference `tyoseikasyobun' on page 11 undefined on input line 19
-8.
+LaTeX Warning: Reference `daiichizi' on page 11 undefined on input line 203.
 
 
-LaTeX Warning: Reference `sihon2' on page 11 undefined on input line 204.
+LaTeX Warning: Reference `dainizi' on page 11 undefined on input line 206.
 
 
-LaTeX Warning: Reference `kinyu' on page 11 undefined on input line 207.
+LaTeX Warning: Reference `genbutsu' on page 11 undefined on input line 209.
 
 [11]
 
-LaTeX Warning: Reference `taisyaku sna' on page 12 undefined on input line 213.
+LaTeX Warning: Reference `kasyobun' on page 12 undefined on input line 212.
 
 
+LaTeX Warning: Reference `tyoseikasyobun' on page 12 undefined on input line 21
+2.
 
-LaTeX Warning: Reference `taisyaku kaikei' on page 12 undefined on input line 2
-13.
+
+LaTeX Warning: Reference `sihon2' on page 12 undefined on input line 218.
+
+
+LaTeX Warning: Reference `kinyu' on page 12 undefined on input line 221.
 
 [12]
+
+LaTeX Warning: Reference `taisyaku sna' on page 13 undefined on input line 227.
+
+
+
+LaTeX Warning: Reference `taisyaku kaikei' on page 13 undefined on input line 2
+27.
+
+[13]
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a0 in font pplr7t!
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a1 in font pplr7t!
- [13] [14]
+ [14] [15]
 
-LaTeX Warning: Reference `taisyaku sna' on page 15 undefined on input line 301.
+LaTeX Warning: Reference `taisyaku sna' on page 16 undefined on input line 315.
 
 
 
-LaTeX Warning: Reference `taisyaku kaikei' on page 15 undefined on input line 3
-01.
+LaTeX Warning: Reference `taisyaku kaikei' on page 16 undefined on input line 3
+15.
 
-[15] [16] [17] [18]
+[16] [17] [18] [19]
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a0 in font pplr7t!
@@ -385,19 +398,11 @@ Missing character: There is no ^^a1 in font pplr7t!
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a2 in font pplr7t!
- [19]
-LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 8.64899pt on input line 472.
-LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 8.64899pt on input line 472.
-LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 6.72699pt on input line 473.
  [20]
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-Overfull \hbox (9.01143pt too wide) in paragraph at lines 536--558
+LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
+(Font)              scaled to size 8.64899pt on input line 487.
+ [21]
+Overfull \hbox (9.01143pt too wide) in paragraph at lines 551--573
  [][][] 
  []
 
@@ -407,112 +412,21 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[21] [22] [23] [24]
-LaTeX Font Info:    Try loading font information for OMS+ppl on input line 663.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[22] [23] [24] [25]
+LaTeX Font Info:    Try loading font information for OMS+ppl on input line 679.
 
  (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omsppl.fd
 File: omsppl.fd 
 )
 LaTeX Font Info:    Font shape `OMS/ppl/m/n' in size <7.6> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 663.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 679.
 LaTeX Font Info:    Font shape `OMS/ppl/m/n' in size <6> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 664.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 680.
 
-
-LaTeX Warning: Reference `eq:zhohou' on page 25 undefined on input line 789.
-
-
-Package caption Warning: \label without proper reference on input line 761.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:houzin agg2' on page 25 undefined on input line 78
-9.
-
-[25] [26]
-
-Package caption Warning: \label without proper reference on input line 806.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:TOPIX100 agg1 yosoku' on page 27 undefined on inpu
-t line 907.
-
-
-Package caption Warning: \label without proper reference on input line 831.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:TOPIX100 agg2 yosoku' on page 27 undefined on inpu
-t line 907.
-
-
-Package caption Warning: \label without proper reference on input line 859.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:houzin agg1 yosoku' on page 27 undefined on input 
-line 910.
-
-
-Package caption Warning: \label without proper reference on input line 884.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:houzin agg2 yosoku' on page 27 undefined on input 
-line 910.
-
-[27]
-
-Package caption Warning: \label without proper reference on input line 960.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:TOPIX100 agg2 kouken1' on page 28 undefined on inp
-ut line 1158.
-
-
-Package caption Warning: \label without proper reference on input line 989.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:houzin agg1 kouken1' on page 28 undefined on input
- line 1158.
-
-
-Package caption Warning: \label without proper reference on input line 1018.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:houzin agg2 kouken1' on page 28 undefined on input
- line 1158.
-
-[28] [29]
-
-Package caption Warning: \label without proper reference on input line 1078.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:TOPIX100 agg2 kouken2' on page 30 undefined on inp
-ut line 1161.
-
-
-Package caption Warning: \label without proper reference on input line 1107.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:houzin agg1 kouken2' on page 30 undefined on input
- line 1161.
-
-
-Package caption Warning: \label without proper reference on input line 1136.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `tb:houzin agg2 kouken2' on page 30 undefined on input
- line 1161.
-
-[30] [31] [32] [33] [34] [35] [36] [37] (./syuron.bbl
+[26] [27] [28] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38] (./syuron.bbl
 LaTeX Font Info:    Font shape `JT1/mc/m/it' in size <10> not available
 (Font)              Font shape `JT1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
@@ -521,19 +435,22 @@ LaTeX Font Info:    Font shape `JY1/mc/m/it' in size <10> not available
 (Font)              Font shape `JY1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 9.60999pt on input line 26.
- [38] [39]) [40]
-(./syuron.aux)
+
+[39] [40]) [41] (./syuron.aux)
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
  ) 
 Here is how much of TeX's memory you used:
- 3451 strings out of 493683
- 48905 string characters out of 6152642
- 152609 words of memory out of 5000000
- 6992 multiletter control sequences out of 15000+600000
- 27275 words of font info for 99 fonts, out of 8000000 for 9000
+ 3463 strings out of 493683
+ 49056 string characters out of 6152642
+ 152523 words of memory out of 5000000
+ 7001 multiletter control sequences out of 15000+600000
+ 29446 words of font info for 106 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
  42i,11n,40p,1121b,503s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on syuron.dvi (40 pages, 177044 bytes).
+Output written on syuron.dvi (42 pages, 183056 bytes).
