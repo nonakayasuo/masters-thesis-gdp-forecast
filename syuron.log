@@ -1,4 +1,4 @@
-This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  13 DEC 2017 14:07
+This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  25 DEC 2017 15:17
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -178,6 +178,15 @@ Package: booktabs 2016/04/27 v1.618033 publication quality tables
 \WF@everypar=\toks21
 Package: wrapfig 2003/01/31  v 3.6
 )
+(c:/texlive/2016/texmf-dist/tex/latex/here/here.sty)
+(c:/texlive/2016/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count109
+\float@exts=\toks22
+\float@box=\box45
+\@float@everytoks=\toks23
+\@floatcapt=\box46
+)
 (c:/texlive/2016/texmf-dist/tex/latex/caption/subcaption.sty
 Package: subcaption 2016/05/22 v1.1-161 Sub-captions (AR)
 
@@ -206,11 +215,12 @@ Package caption Info: \@makecaption = \long macro:#1#2->{\small \advance \lefts
 kip .0628\linewidth \advance \rightskip .0628\linewidth \vskip \abovecaptionski
 p \sbox \@tempboxa {#1\hskip 1zw\relax #2}\ifdim \wd \@tempboxa <\hsize \center
 ing \fi #1\hskip 1zw\relax #2\par \vskip \belowcaptionskip }.
-\c@ContinuedFloat=\count109
+\c@ContinuedFloat=\count110
+Package caption Info: float package is loaded.
 Package caption Info: wrapfig package is loaded.
 )
-\c@subfigure=\count110
-\c@subtable=\count111
+\c@subfigure=\count111
+\c@subtable=\count112
 ) (./syuron.aux)
 \openout1 = `syuron.aux'.
 
@@ -311,84 +321,15 @@ LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 4.805pt on input line 143.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
 (Font)              scaled to size 5.76599pt on input line 143.
- [8] [9]
-LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <10> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 179.
-LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 179.
-LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <10> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 179.
-LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 179.
-LaTeX Font Info:    Font shape `OT1/ppl/bx/n' in size <10> not available
-(Font)              Font shape `OT1/ppl/b/n' tried instead on input line 179.
-
-
-LaTeX Warning: Reference `kokunai' on page 10 undefined on input line 179.
-
-
-LaTeX Warning: Reference `kokuminkasyobun' on page 10 undefined on input line 1
-79.
-
-
-LaTeX Warning: Reference `sihon' on page 10 undefined on input line 179.
-
-
-LaTeX Warning: Reference `kaigai' on page 10 undefined on input line 179.
-
-[10]
-
-LaTeX Warning: Reference `syotoku' on page 11 undefined on input line 200.
-
-
-LaTeX Warning: Reference `daiichizi' on page 11 undefined on input line 203.
-
-
-LaTeX Warning: Reference `dainizi' on page 11 undefined on input line 206.
-
-
-LaTeX Warning: Reference `genbutsu' on page 11 undefined on input line 209.
-
-[11]
-
-LaTeX Warning: Reference `kasyobun' on page 12 undefined on input line 212.
-
-
-LaTeX Warning: Reference `tyoseikasyobun' on page 12 undefined on input line 21
-2.
-
-
-LaTeX Warning: Reference `sihon2' on page 12 undefined on input line 218.
-
-
-LaTeX Warning: Reference `kinyu' on page 12 undefined on input line 221.
-
-[12]
-
-LaTeX Warning: Reference `taisyaku sna' on page 13 undefined on input line 227.
-
-
-
-LaTeX Warning: Reference `taisyaku kaikei' on page 13 undefined on input line 2
-27.
-
-[13]
+ [8] [9] [10] [11] [12] [13]
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a0 in font pplr7t!
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a1 in font pplr7t!
- [14] [15]
-
-LaTeX Warning: Reference `taisyaku sna' on page 16 undefined on input line 315.
-
-
-
-LaTeX Warning: Reference `taisyaku kaikei' on page 16 undefined on input line 3
-15.
-
-[16] [17] [18] [19]
+ [14] [15] [16] [17]
+[18] [19] [20]
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a0 in font pplr7t!
@@ -398,11 +339,11 @@ Missing character: There is no ^^a1 in font pplr7t!
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a2 in font pplr7t!
- [20]
-LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 8.64899pt on input line 487.
  [21]
-Overfull \hbox (9.01143pt too wide) in paragraph at lines 551--573
+LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
+(Font)              scaled to size 8.64899pt on input line 499.
+ [22]
+Overfull \hbox (9.01143pt too wide) in paragraph at lines 563--585
  [][][] 
  []
 
@@ -415,18 +356,49 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[22] [23] [24] [25]
-LaTeX Font Info:    Try loading font information for OMS+ppl on input line 679.
+[23] [24] [25] [26]
+LaTeX Font Info:    Try loading font information for OMS+ppl on input line 691.
 
  (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omsppl.fd
 File: omsppl.fd 
 )
 LaTeX Font Info:    Font shape `OMS/ppl/m/n' in size <7.6> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 679.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 691.
 LaTeX Font Info:    Font shape `OMS/ppl/m/n' in size <6> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 680.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 692.
 
-[26] [27] [28] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38] (./syuron.bbl
+[27] [28] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38]
+File: kokunai.png Graphic file (type bmp)
+ <kokunai.png>
+File: kokunai.png Graphic file (type bmp)
+
+<kokunai.png>
+File: sihon.png Graphic file (type bmp)
+ <sihon.png> [39]
+File: kaigai.png Graphic file (type bmp)
+ <kaigai.png>
+File: syotoku.png Graphic file (type bmp)
+ <syotoku.png> [40]
+File: daiichizi.png Graphic file (type bmp)
+ <daiichizi.png>
+File: dainizi.png Graphic file (type bmp)
+
+<dainizi.png>
+File: genbutsu.png Graphic file (type bmp)
+ <genbutsu.png> [41]
+File: kasyobun.png Graphic file (type bmp)
+ <kasyobun.png>
+File: tyoseikasyobun.png Graphic file (type bmp)
+ <tyoseikasyobun.png>
+File: sihon2.png Graphic file (type bmp)
+
+<sihon2.png>
+File: kinyu.png Graphic file (type bmp)
+ <kinyu.png> [42]
+File: kaikei.png Graphic file (type bmp)
+ <kaikei.png>
+File: sna.png Graphic file (type bmp)
+ <sna.png> [43] [44] (./syuron.bbl
 LaTeX Font Info:    Font shape `JT1/mc/m/it' in size <10> not available
 (Font)              Font shape `JT1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
@@ -436,21 +408,14 @@ LaTeX Font Info:    Font shape `JY1/mc/m/it' in size <10> not available
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 9.60999pt on input line 26.
 
-[39] [40]) [41] (./syuron.aux)
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
- ) 
+[45] [46]) [47] [48] (./syuron.aux) ) 
 Here is how much of TeX's memory you used:
- 3463 strings out of 493683
- 49056 string characters out of 6152642
- 152523 words of memory out of 5000000
- 7001 multiletter control sequences out of 15000+600000
- 29446 words of font info for 106 fonts, out of 8000000 for 9000
+ 3609 strings out of 493683
+ 51339 string characters out of 6152642
+ 140177 words of memory out of 5000000
+ 7112 multiletter control sequences out of 15000+600000
+ 29066 words of font info for 105 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 42i,11n,40p,1121b,503s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 42i,11n,40p,1159b,507s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on syuron.dvi (42 pages, 183056 bytes).
+Output written on syuron.dvi (49 pages, 190348 bytes).
