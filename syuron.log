@@ -1,4 +1,4 @@
-This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  25 DEC 2017 15:17
+This is e-pTeX, Version 3.14159265-p3.7-160201-2.6 (utf8.sjis) (TeX Live 2016/W32TeX) (preloaded format=platex 2017.1.29)  3 JAN 2018 15:50
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -224,25 +224,25 @@ Package caption Info: wrapfig package is loaded.
 ) (./syuron.aux)
 \openout1 = `syuron.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 18.
-LaTeX Font Info:    ... okay on input line 18.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 18.
-LaTeX Font Info:    ... okay on input line 18.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 18.
-LaTeX Font Info:    ... okay on input line 18.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 18.
-LaTeX Font Info:    ... okay on input line 18.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 18.
-LaTeX Font Info:    ... okay on input line 18.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 18.
-LaTeX Font Info:    ... okay on input line 18.
-LaTeX Font Info:    Checking defaults for JY1/mc/m/n on input line 18.
-LaTeX Font Info:    ... okay on input line 18.
-LaTeX Font Info:    Checking defaults for JT1/mc/m/n on input line 18.
-LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for JY1/mc/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for JT1/mc/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
  (I search kanjifont definition file: . . )
 (I search font definition file: . . . . . . . )
-LaTeX Font Info:    Try loading font information for OT1+ppl on input line 18.
+LaTeX Font Info:    Try loading font information for OT1+ppl on input line 16.
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/ot1ppl.fd
 File: ot1ppl.fd 2001/06/04 font definitions for OT1/ppl.
@@ -250,36 +250,36 @@ File: ot1ppl.fd 2001/06/04 font definitions for OT1/ppl.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 16.60605pt on input line 19.
+(Font)              scaled to size 16.60605pt on input line 17.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 16.60605pt on input line 19.
+(Font)              scaled to size 16.60605pt on input line 17.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 19.
+(Font)              scaled to size 11.53198pt on input line 17.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 19.
-LaTeX Font Info:    Try loading font information for OML+zplm on input line 19.
+(Font)              scaled to size 11.53198pt on input line 17.
+LaTeX Font Info:    Try loading font information for OML+zplm on input line 17.
 
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omlzplm.fd
 File: omlzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OML/zplm.
 )
-LaTeX Font Info:    Try loading font information for OMS+zplm on input line 19.
+LaTeX Font Info:    Try loading font information for OMS+zplm on input line 17.
 
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omszplm.fd
 File: omszplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMS/zplm.
 )
-LaTeX Font Info:    Try loading font information for OMX+zplm on input line 19.
+LaTeX Font Info:    Try loading font information for OMX+zplm on input line 17.
 
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omxzplm.fd
 File: omxzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMX/zplm.
 )
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 8.64899pt on input line 19.
+(Font)              scaled to size 8.64899pt on input line 17.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 6.72699pt on input line 19.
-LaTeX Font Info:    Try loading font information for OT1+zplm on input line 19.
+(Font)              scaled to size 6.72699pt on input line 17.
+LaTeX Font Info:    Try loading font information for OT1+zplm on input line 17.
 
 
 (c:/texlive/2016/texmf-dist/tex/latex/psnfss/ot1zplm.fd
@@ -288,17 +288,18 @@ File: ot1zplm.fd 2002/09/08 Fontinst v1.914 font definitions for OT1/zplm.
 
 ]
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 23.
+(Font)              scaled to size 9.60999pt on input line 19.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 9.60999pt on input line 23.
+(Font)              scaled to size 9.60999pt on input line 19.
+ [1]
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 13.83836pt on input line 23.
+(Font)              scaled to size 13.83836pt on input line 30.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 13.83836pt on input line 23.
+(Font)              scaled to size 13.83836pt on input line 30.
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 13.83836pt on input line 23.
+(Font)              scaled to size 13.83836pt on input line 30.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 13.83836pt on input line 23.
+(Font)              scaled to size 13.83836pt on input line 30.
  (./syuron.toc
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 (Font)              scaled to size 7.30359pt on input line 3.
@@ -308,19 +309,18 @@ LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 \tf@toc=\write3
 \openout3 = `syuron.toc'.
 
-
 [1] [2] [3]
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 77.
+(Font)              scaled to size 11.53198pt on input line 90.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 11.53198pt on input line 77.
+(Font)              scaled to size 11.53198pt on input line 90.
  [4] [5] [6] [7]
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 7.30359pt on input line 143.
+(Font)              scaled to size 7.30359pt on input line 156.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 4.805pt on input line 143.
+(Font)              scaled to size 4.805pt on input line 156.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 5.76599pt on input line 143.
+(Font)              scaled to size 5.76599pt on input line 156.
  [8] [9] [10] [11] [12] [13]
 Missing character: There is no ^^e2 in font pplr7t!
 Missing character: There is no ^^91 in font pplr7t!
@@ -341,31 +341,22 @@ Missing character: There is no ^^91 in font pplr7t!
 Missing character: There is no ^^a2 in font pplr7t!
  [21]
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 8.64899pt on input line 499.
+(Font)              scaled to size 8.64899pt on input line 506.
  [22]
-Overfull \hbox (9.01143pt too wide) in paragraph at lines 563--585
+Overfull \hbox (9.01143pt too wide) in paragraph at lines 569--591
  [][][] 
  []
 
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
 [23] [24] [25] [26]
-LaTeX Font Info:    Try loading font information for OMS+ppl on input line 691.
+LaTeX Font Info:    Try loading font information for OMS+ppl on input line 697.
 
  (c:/texlive/2016/texmf-dist/tex/latex/psnfss/omsppl.fd
 File: omsppl.fd 
 )
 LaTeX Font Info:    Font shape `OMS/ppl/m/n' in size <7.6> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 691.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 697.
 LaTeX Font Info:    Font shape `OMS/ppl/m/n' in size <6> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 692.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 698.
 
 [27] [28] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38]
 File: kokunai.png Graphic file (type bmp)
@@ -395,10 +386,10 @@ File: sihon2.png Graphic file (type bmp)
 <sihon2.png>
 File: kinyu.png Graphic file (type bmp)
  <kinyu.png> [42]
-File: kaikei.png Graphic file (type bmp)
- <kaikei.png>
 File: sna.png Graphic file (type bmp)
- <sna.png> [43] [44] (./syuron.bbl
+ <sna.png>
+File: kaikei.png Graphic file (type bmp)
+ <kaikei.png> [43] [44] (./syuron.bbl
 LaTeX Font Info:    Font shape `JT1/mc/m/it' in size <10> not available
 (Font)              Font shape `JT1/mc/m/n' tried instead on input line 26.
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
@@ -410,12 +401,12 @@ LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
 
 [45] [46]) [47] [48] (./syuron.aux) ) 
 Here is how much of TeX's memory you used:
- 3609 strings out of 493683
- 51339 string characters out of 6152642
+ 3610 strings out of 493683
+ 51384 string characters out of 6152642
  140177 words of memory out of 5000000
- 7112 multiletter control sequences out of 15000+600000
+ 7113 multiletter control sequences out of 15000+600000
  29066 words of font info for 105 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 42i,11n,40p,1159b,507s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 42i,11n,40p,1285b,507s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on syuron.dvi (49 pages, 190348 bytes).
+Output written on syuron.dvi (50 pages, 194912 bytes).
