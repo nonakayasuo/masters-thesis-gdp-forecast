@@ -31,46 +31,362 @@ I'm skipping whatever remains of this entry
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 12000 items from 9000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
+Name 1 in "Ball, R., and Sadka, G." has a comma at the end for entry Ball2015
+while executing---line 4872 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014b
+while executing---line 4872 of file jecon.bst
+Name 1 in "Nissim, D., and Penman, S. H." has a comma at the end for entry Nissim2001
+while executing---line 4872 of file jecon.bst
+Name 1 in "Ball, R., and Brown, P." has a comma at the end for entry Ball1968
+while executing---line 4872 of file jecon.bst
+Name 1 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 4872 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G. and Sadka, R." has a comma at the end for entry Sadka2009
+while executing---line 4872 of file jecon.bst
+Name 1 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 4872 of file jecon.bst
+Name 1 in "Hirshleifer, D., and Hou, K. and Teoh, S. H." has a comma at the end for entry Hirshleifer2009
+while executing---line 4872 of file jecon.bst
+Name 1 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 4872 of file jecon.bst
+Name 1 in "Shivakumar, L., and Urcan, O." has a comma at the end for entry Shivakumar2014
+while executing---line 4872 of file jecon.bst
+Name 1 in "Barth, M. E., and Konchitchki, Y. and Landsman, W. R." has a comma at the end for entry Barth2013
+while executing---line 4872 of file jecon.bst
+Name 1 in "Curtis, A., and Lewis-Western, M. F. and Toynbee, S." has a comma at the end for entry curtis2015
+while executing---line 4872 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014a
+while executing---line 4872 of file jecon.bst
+Name 1 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4872 of file jecon.bst
+Name 1 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 4872 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4872 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4872 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G." has a comma at the end for entry Ball2015
+while executing---line 4876 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014b
+while executing---line 4876 of file jecon.bst
+Name 1 in "Nissim, D., and Penman, S. H." has a comma at the end for entry Nissim2001
+while executing---line 4876 of file jecon.bst
+Name 1 in "Ball, R., and Brown, P." has a comma at the end for entry Ball1968
+while executing---line 4876 of file jecon.bst
+Name 1 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 4876 of file jecon.bst
+Name 2 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 4876 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G. and Sadka, R." has a comma at the end for entry Sadka2009
+while executing---line 4876 of file jecon.bst
+Name 1 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 4876 of file jecon.bst
+Name 2 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 4876 of file jecon.bst
+Name 1 in "Hirshleifer, D., and Hou, K. and Teoh, S. H." has a comma at the end for entry Hirshleifer2009
+while executing---line 4876 of file jecon.bst
+Name 1 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 4876 of file jecon.bst
+Name 2 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 4876 of file jecon.bst
+Name 1 in "Shivakumar, L., and Urcan, O." has a comma at the end for entry Shivakumar2014
+while executing---line 4876 of file jecon.bst
+Name 1 in "Barth, M. E., and Konchitchki, Y. and Landsman, W. R." has a comma at the end for entry Barth2013
+while executing---line 4876 of file jecon.bst
+Name 1 in "Curtis, A., and Lewis-Western, M. F. and Toynbee, S." has a comma at the end for entry curtis2015
+while executing---line 4876 of file jecon.bst
+Name 2 in "Li, N. and Richardson, S., and Tuna, I." has a comma at the end for entry Li2014
+while executing---line 4876 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014a
+while executing---line 4876 of file jecon.bst
+Name 1 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4876 of file jecon.bst
+Name 2 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4876 of file jecon.bst
+Name 3 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4876 of file jecon.bst
+Name 1 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 4876 of file jecon.bst
+Name 2 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 4876 of file jecon.bst
+Name 2 in "Gallo, L. A. and Hann, R. N., and Li, C." has a comma at the end for entry Gallo2016
+while executing---line 4876 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4876 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4876 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G." has a comma at the end for entry Ball2015
+while executing---line 4880 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014b
+while executing---line 4880 of file jecon.bst
+Name 1 in "Nissim, D., and Penman, S. H." has a comma at the end for entry Nissim2001
+while executing---line 4880 of file jecon.bst
+Name 1 in "Ball, R., and Brown, P." has a comma at the end for entry Ball1968
+while executing---line 4880 of file jecon.bst
+Name 1 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 4880 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G. and Sadka, R." has a comma at the end for entry Sadka2009
+while executing---line 4880 of file jecon.bst
+Name 1 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 4880 of file jecon.bst
+Name 1 in "Hirshleifer, D., and Hou, K. and Teoh, S. H." has a comma at the end for entry Hirshleifer2009
+while executing---line 4880 of file jecon.bst
+Name 1 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 4880 of file jecon.bst
+Name 1 in "Shivakumar, L., and Urcan, O." has a comma at the end for entry Shivakumar2014
+while executing---line 4880 of file jecon.bst
+Name 1 in "Barth, M. E., and Konchitchki, Y. and Landsman, W. R." has a comma at the end for entry Barth2013
+while executing---line 4880 of file jecon.bst
+Name 1 in "Curtis, A., and Lewis-Western, M. F. and Toynbee, S." has a comma at the end for entry curtis2015
+while executing---line 4880 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014a
+while executing---line 4880 of file jecon.bst
+Name 1 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4880 of file jecon.bst
+Name 1 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 4880 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4880 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G." has a comma at the end for entry Ball2015
+while executing---line 4884 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014b
+while executing---line 4884 of file jecon.bst
+Name 1 in "Nissim, D., and Penman, S. H." has a comma at the end for entry Nissim2001
+while executing---line 4884 of file jecon.bst
+Name 1 in "Ball, R., and Brown, P." has a comma at the end for entry Ball1968
+while executing---line 4884 of file jecon.bst
+Name 1 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 4884 of file jecon.bst
+Name 2 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 4884 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G. and Sadka, R." has a comma at the end for entry Sadka2009
+while executing---line 4884 of file jecon.bst
+Name 1 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 4884 of file jecon.bst
+Name 2 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 4884 of file jecon.bst
+Name 1 in "Hirshleifer, D., and Hou, K. and Teoh, S. H." has a comma at the end for entry Hirshleifer2009
+while executing---line 4884 of file jecon.bst
+Name 1 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 4884 of file jecon.bst
+Name 2 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 4884 of file jecon.bst
+Name 1 in "Shivakumar, L., and Urcan, O." has a comma at the end for entry Shivakumar2014
+while executing---line 4884 of file jecon.bst
+Name 1 in "Barth, M. E., and Konchitchki, Y. and Landsman, W. R." has a comma at the end for entry Barth2013
+while executing---line 4884 of file jecon.bst
+Name 1 in "Curtis, A., and Lewis-Western, M. F. and Toynbee, S." has a comma at the end for entry curtis2015
+while executing---line 4884 of file jecon.bst
+Name 2 in "Li, N. and Richardson, S., and Tuna, I." has a comma at the end for entry Li2014
+while executing---line 4884 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014a
+while executing---line 4884 of file jecon.bst
+Name 1 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4884 of file jecon.bst
+Name 2 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4884 of file jecon.bst
+Name 3 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4884 of file jecon.bst
+Name 1 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 4884 of file jecon.bst
+Name 2 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 4884 of file jecon.bst
+Name 2 in "Gallo, L. A. and Hann, R. N., and Li, C." has a comma at the end for entry Gallo2016
+while executing---line 4884 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4884 of file jecon.bst
+Name 1 in "Ball, R., and Brown, P." has a comma at the end for entry Ball1968
+while executing---line 4953 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G." has a comma at the end for entry Ball2015
+while executing---line 4953 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G. and Sadka, R." has a comma at the end for entry Sadka2009
+while executing---line 4953 of file jecon.bst
+Name 1 in "Barth, M. E., and Konchitchki, Y. and Landsman, W. R." has a comma at the end for entry Barth2013
+while executing---line 4953 of file jecon.bst
+Name 1 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 4953 of file jecon.bst
+Name 2 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 4953 of file jecon.bst
+Name 1 in "Curtis, A., and Lewis-Western, M. F. and Toynbee, S." has a comma at the end for entry curtis2015
+while executing---line 4953 of file jecon.bst
+Name 1 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 4953 of file jecon.bst
+Name 2 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 4953 of file jecon.bst
+Name 2 in "Gallo, L. A. and Hann, R. N., and Li, C." has a comma at the end for entry Gallo2016
+while executing---line 4953 of file jecon.bst
+Name 1 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 4953 of file jecon.bst
+Name 2 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 4953 of file jecon.bst
+Name 1 in "Hirshleifer, D., and Hou, K. and Teoh, S. H." has a comma at the end for entry Hirshleifer2009
+while executing---line 4953 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014a
+while executing---line 4953 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014b
+while executing---line 4953 of file jecon.bst
+Name 1 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 4953 of file jecon.bst
+Name 2 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 4953 of file jecon.bst
+Name 2 in "Li, N. and Richardson, S., and Tuna, I." has a comma at the end for entry Li2014
+while executing---line 4953 of file jecon.bst
+Name 1 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4953 of file jecon.bst
+Name 2 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4953 of file jecon.bst
+Name 3 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 4953 of file jecon.bst
+Name 1 in "Nissim, D., and Penman, S. H." has a comma at the end for entry Nissim2001
+while executing---line 4953 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4953 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4953 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 4953 of file jecon.bst
+Name 1 in "Shivakumar, L., and Urcan, O." has a comma at the end for entry Shivakumar2014
+while executing---line 4953 of file jecon.bst
+Name 1 in "Ball, R., and Brown, P." has a comma at the end for entry Ball1968
+while executing---line 5000 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G." has a comma at the end for entry Ball2015
+while executing---line 5000 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G. and Sadka, R." has a comma at the end for entry Sadka2009
+while executing---line 5000 of file jecon.bst
+Name 1 in "Barth, M. E., and Konchitchki, Y. and Landsman, W. R." has a comma at the end for entry Barth2013
+while executing---line 5000 of file jecon.bst
+Name 1 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 5000 of file jecon.bst
+Name 2 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 5000 of file jecon.bst
+Name 1 in "Curtis, A., and Lewis-Western, M. F. and Toynbee, S." has a comma at the end for entry curtis2015
+while executing---line 5000 of file jecon.bst
+Name 1 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 5000 of file jecon.bst
+Name 2 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 5000 of file jecon.bst
+Name 2 in "Gallo, L. A. and Hann, R. N., and Li, C." has a comma at the end for entry Gallo2016
+while executing---line 5000 of file jecon.bst
+Name 1 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 5000 of file jecon.bst
+Name 2 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 5000 of file jecon.bst
+Name 1 in "Hirshleifer, D., and Hou, K. and Teoh, S. H." has a comma at the end for entry Hirshleifer2009
+while executing---line 5000 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014a
+while executing---line 5000 of file jecon.bst
+Name 1 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 5000 of file jecon.bst
+Name 2 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 5000 of file jecon.bst
+Name 2 in "Li, N. and Richardson, S., and Tuna, I." has a comma at the end for entry Li2014
+while executing---line 5000 of file jecon.bst
+Name 1 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 5000 of file jecon.bst
+Name 2 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 5000 of file jecon.bst
+Name 3 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 5000 of file jecon.bst
+Name 1 in "Nissim, D., and Penman, S. H." has a comma at the end for entry Nissim2001
+while executing---line 5000 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 5000 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 5000 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 5000 of file jecon.bst
+Name 1 in "Shivakumar, L., and Urcan, O." has a comma at the end for entry Shivakumar2014
+while executing---line 5000 of file jecon.bst
+Name 1 in "Ball, R., and Brown, P." has a comma at the end for entry Ball1968
+while executing---line 5088 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G." has a comma at the end for entry Ball2015
+while executing---line 5088 of file jecon.bst
+Name 1 in "Ball, R., and Sadka, G. and Sadka, R." has a comma at the end for entry Sadka2009
+while executing---line 5088 of file jecon.bst
+Name 1 in "Barth, M. E., and Konchitchki, Y. and Landsman, W. R." has a comma at the end for entry Barth2013
+while executing---line 5088 of file jecon.bst
+Name 1 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 5088 of file jecon.bst
+Name 2 in "Bonsall, S. B., and Bozanic, Z., and Fischer, P. E." has a comma at the end for entry Bonsall2013
+while executing---line 5088 of file jecon.bst
 Warning--there is no volume, number, and pages in Bonsall2013
+Name 1 in "Curtis, A., and Lewis-Western, M. F. and Toynbee, S." has a comma at the end for entry curtis2015
+while executing---line 5088 of file jecon.bst
+Name 1 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 5088 of file jecon.bst
+Name 2 in "Defond, M. L., and Konchitchki, Y., and McMullin, J. L. and O'Leary, D. E." has a comma at the end for entry Defond2013
+while executing---line 5088 of file jecon.bst
 Warning--there is no volume, number, and pages in Dichev2013
+Name 2 in "Gallo, L. A. and Hann, R. N., and Li, C." has a comma at the end for entry Gallo2016
+while executing---line 5088 of file jecon.bst
+Name 1 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 5088 of file jecon.bst
+Name 2 in "He, W., and Rong, M., and Hu" has a comma at the end for entry He2014
+while executing---line 5088 of file jecon.bst
+Name 1 in "Hirshleifer, D., and Hou, K. and Teoh, S. H." has a comma at the end for entry Hirshleifer2009
+while executing---line 5088 of file jecon.bst
+Name 1 in "Konchitchki, Y., and Patatoukas, P. N." has a comma at the end for entry Konchitchki2014a
+while executing---line 5088 of file jecon.bst
+Name 1 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 5088 of file jecon.bst
+Name 2 in "Kothari, S. P., and Lewellen, J., and Warner, J. B." has a comma at the end for entry Kothari2006
+while executing---line 5088 of file jecon.bst
+Name 2 in "Li, N. and Richardson, S., and Tuna, I." has a comma at the end for entry Li2014
+while executing---line 5088 of file jecon.bst
 Warning--there is no volume, number, and pages in Muramiya2016
+Name 1 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 5088 of file jecon.bst
+Name 2 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 5088 of file jecon.bst
+Name 3 in "Nallareddy, S., and Ogneva, M., and Berger, P., and Donaldson, J. and Fischer, P." has a comma at the end for entry Nallareddy2014
+while executing---line 5088 of file jecon.bst
 Warning--there is no volume, number, and pages in Nallareddy2014
+Name 1 in "Nissim, D., and Penman, S. H." has a comma at the end for entry Nissim2001
+while executing---line 5088 of file jecon.bst
 Warning--there is no volume, number, and pages in Ogneva2013
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 5088 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 5088 of file jecon.bst
+Name 1 in "Lundholm, R. J., and Sloan, R. G. and (深井 忠 and 高橋 美穂子 and 山田 純平訳" has a comma at the end for entry Lundholm2015
+while executing---line 5088 of file jecon.bst
+Name 1 in "Shivakumar, L., and Urcan, O." has a comma at the end for entry Shivakumar2014
+while executing---line 5088 of file jecon.bst
 Warning--there is no volume, number, and pages in Shivakumar2014
 Warning--there's a number but no volume in Kawagoe2008
 Warning--there is no volume, number, and pages in 藤原2016
 You've used 41 entries,
             9741 wiz_defined-function locations,
-            2045 strings with 18758 characters,
-and the built_in function-call counts, 66187 in all, are:
-= -- 10651
+            2045 strings with 18595 characters,
+and the built_in function-call counts, 66318 in all, are:
+= -- 10681
 > -- 1500
 < -- 102
 + -- 531
 - -- 487
-* -- 2767
-:= -- 8454
+* -- 2768
+:= -- 8460
 add.period$ -- 25
 call.type$ -- 41
 change.case$ -- 286
 chr.to.int$ -- 40
 cite$ -- 49
 duplicate$ -- 1831
-empty$ -- 3733
+empty$ -- 3739
 format.name$ -- 736
-if$ -- 18292
+if$ -- 18328
 int.to.chr$ -- 1
 int.to.str$ -- 0
 missing$ -- 0
 newline$ -- 147
 num.names$ -- 331
-pop$ -- 934
+pop$ -- 933
 preamble$ -- 1
 purify$ -- 401
 quote$ -- 0
-skip$ -- 5847
+skip$ -- 5869
 stack$ -- 0
-substring$ -- 5342
+substring$ -- 5373
 swap$ -- 224
 text.length$ -- 146
 text.prefix$ -- 115
@@ -81,4 +397,4 @@ while$ -- 339
 width$ -- 0
 write$ -- 642
 is.kanji.str$ -- 1713
-(There were 3 error messages)
+(There were 161 error messages)
