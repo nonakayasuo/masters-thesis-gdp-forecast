@@ -1,0 +1,12 @@
+*.aux
+*.bb
+*.xbb
+*.bbl
+*.blg
+*.dvi
+*.log
+*.synctex.gz
+*.toc
+*.out
+*.BAK
+.DS_Store
